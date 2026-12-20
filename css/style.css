@@ -775,6 +775,22 @@ html:not(.js) .toolbox__hint{ display:none; }
 .skill-group li:last-child{ border-bottom:0; }
 
 /* ---------- 11. Work ---------- */
+.oil-preview{
+  display:grid; grid-template-columns:1fr 1.15fr; align-items:center;
+  gap:clamp(24px,5vw,80px); margin-top:clamp(40px,5vw,72px);
+  padding:clamp(24px,4vw,56px); border-radius:var(--radius-lg);
+  border:1px solid rgba(110,225,209,.24);
+  background:radial-gradient(75% 120% at 100% 10%,#124349,transparent 80%),var(--bg-2);
+}
+.oil-preview .eyebrow{ color:#6ee1d1; margin-bottom:16px; }
+.oil-preview__summary{ max-width:42ch; margin:16px 0 24px; color:var(--text-dim); }
+.oil-preview img{ border-radius:10px; box-shadow:0 12px 40px rgba(0,0,0,.4); }
+.oil-preview:hover, .oil-preview:focus-visible{ border-color:#6ee1d1; }
+.oil-preview:hover .btn, .oil-preview:focus-visible .btn{ background:var(--text); color:var(--bg); }
+@media (max-width:760px){
+  .oil-preview{ grid-template-columns:1fr; }
+}
+
 .case{
   position:relative; margin-top:clamp(48px,6vw,80px);
   padding:clamp(20px,4vw,56px); border-radius:var(--radius-lg);

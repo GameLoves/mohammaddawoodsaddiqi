@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#05060b" />
+    <title>Oil System · Fuel Shop Management System | Mohammad Dawood Saddiqi</title>
+    <meta
+      name="description"
+      content="A fuel shop management system I built for Afghan businesses. Explore fuel sales, warehouse stock, Sarafi payments and offline operations with sample transactions."
+    />
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;family=Vazirmatn:wght@500&amp;display=swap"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="oil-system.css" />
+  </head>
+  <body>
+    <nav class="container product-nav" aria-label="Portfolio">
+      <a class="brand" href="../">
+        <img src="../assets/favicon.svg" width="36" height="36" alt="" />
+        Dawood Saddiqi
+      </a>
+      <a class="btn btn--sm btn--ghost" href="../#work">← Products</a>
+    </nav>
+
+    <main class="container">
+      <header class="showcase introduction">
+        <div>
+          <p class="eyebrow"><span class="eyebrow__rule"></span>Business systems</p>
+          <h1>Oil System</h1>
+          <p class="native" lang="fa-AF" dir="rtl">سیستم مدیریت نفت فروشی</p>
+          <p class="description">
+            I built this fuel shop management system for Afghan dealers who buy
+            fuel by the ton and sell it by the barrel or liter. Every sale updates
+            the same stock ledger, whichever unit the cashier uses.
+          </p>
+          <a class="btn btn--light" href="#sale">Follow a sale <span aria-hidden="true">↓</span></a>
+        </div>
+        <figure>
+          <a href="dashboard.png">
+            <img src="dashboard.png" width="1440" height="1022" alt="Dashboard comparing cash and hawala sales, fuel stock and monthly sales trends" />
+            <span>Dashboard · Sample data <span>Full size ↗</span></span>
+          </a>
+        </figure>
+      </header>
+
+      <section class="showcase checkout" id="sale" aria-labelledby="sale-title">
+        <div>
+          <p class="eyebrow">Sales &amp; receipts</p>
+          <h2 id="sale-title">Four barrels of diesel</h2>
+          <p>
+            At the central depot, a cashier enters four barrels at 15,540 AFN each.
+            With this shop’s barrel set to 222 liters, the checkout shows
+            <strong>888 liters for 62,160 AFN</strong>.
+          </p>
+          <p>
+            Before printing the receipt, the cashier can see that the sale will
+            leave 7,112 liters in stock. The customer can pay in cash, by bank
+            transfer or through a Sarafi, and split the payment across methods.
+          </p>
+        </div>
+        <figure>
+          <a href="sale.png">
+            <img src="sale.png" width="1440" height="932" alt="Diesel sale showing the price per liter and stock before and after checkout" loading="lazy" />
+            <span>New sale · Sample data <span>Full size ↗</span></span>
+          </a>
+        </figure>
+      </section>
+
+      <section class="showcase" aria-labelledby="stock-title">
+        <div>
+          <p class="eyebrow">Purchases &amp; inventory</p>
+          <h2 id="stock-title">Stock by depot</h2>
+          <p>
+            A delivery arrives by weight. Staff record the fuel’s density to
+            calculate its volume, then add transport costs to the purchase price
+            to get the cost per liter.
+          </p>
+          <p>
+            The stock view flags kerosene at the west depot because its
+            <strong>1,500 liters fall below the 2,000-liter threshold</strong>.
+            Managers can check the ledger for transfers, sales and losses before
+            deciding when to reorder.
+          </p>
+        </div>
+        <figure>
+          <a href="inventory.png">
+            <img src="inventory.png" width="1440" height="884" alt="Stock at two depots with a low-stock warning for kerosene at the west depot" loading="lazy" />
+            <span>Inventory · Sample data <span>Full size ↗</span></span>
+          </a>
+        </figure>
+      </section>
+
+      <section class="operations" aria-labelledby="operations-title">
+        <h2 id="operations-title">Running the shop</h2>
+        <div class="features">
+          <div>
+            <h3>Sarafi accounts</h3>
+            <p>Each hawala payment links to the money exchanger’s account. Staff can reconcile transfers, commissions and balances separately for each currency.</p>
+          </div>
+          <div>
+            <h3>Credit and expenses</h3>
+            <p>Record partial payments, follow outstanding customer balances and track company borrowing and repayments. Attach receipts to daily expenses.</p>
+          </div>
+          <div>
+            <h3>Payroll in the Afghan calendar</h3>
+            <p>Run payroll by Solar Hijri month, from Hamal through Hut. Employee statements show installments, bonuses, deductions and salary advances.</p>
+          </div>
+          <div>
+            <h3>Reports and receipts</h3>
+            <p>Compare daily and monthly sales, review losses and export reports as PDF, Excel or CSV. Print receipts on A4 or thermal paper.</p>
+          </div>
+          <div>
+            <h3>Dari, Pashto and English</h3>
+            <p>Staff can choose their language, digits and text size. The layout switches to right-to-left for Dari and Pashto, including localized receipts and reports.</p>
+          </div>
+          <div>
+            <h3>Access and backups</h3>
+            <p>Managers assign permissions by role and user, review the audit log and schedule daily, weekly and yearly backups on the shop computer.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="engineering" aria-labelledby="offline-title">
+        <h2 id="offline-title">When the connection drops</h2>
+        <div>
+          <p>
+            I built the interface as an installable React web app. If the shop
+            server goes offline, the browser stores transactions locally in
+            IndexedDB and sends them when the connection returns.
+          </p>
+          <p>
+            Each transaction carries a unique ID so a retry can’t record the
+            same sale twice. The FastAPI backend stores records in MySQL or
+            MariaDB. Staff can review pending entries and resolve conflicts
+            in the Sync Center.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="container product-footer">
+      <a class="link" href="../#work">← Back to products</a>
+      <a class="btn btn--light" href="../#contact">Contact Dawood ↗</a>
+    </footer>
+  </body>
+</html>
+
