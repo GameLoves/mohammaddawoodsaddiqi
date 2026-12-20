@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scene test</title>
+<link rel="icon" href="data:,">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+  :root{--bg:#05060b;--text:#eef1f8;--dim:#a3abc0;}
+  *{box-sizing:border-box;margin:0}
+  html{background:var(--bg)}
+  body{background:var(--bg);color:var(--text);font:17px/1.65 system-ui,sans-serif;overflow-x:clip}
+  #webgl{position:fixed;inset:0;z-index:0;pointer-events:none;display:block}
+  html.no-webgl body{background:radial-gradient(circle at 70% 40%,#1d3fa5 0,transparent 40%),var(--bg)}
+  section{position:relative;z-index:1;min-height:130vh;padding:14vh clamp(20px,5vw,48px)}
+  .wrap{max-width:1320px;margin:0 auto;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}
+  .col{max-width:62ch}
+  h1,h2{font-size:clamp(2.4rem,6vw,6rem);letter-spacing:-.035em;line-height:.95;margin-bottom:24px}
+  .eyebrow{font:12px/1 ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin-bottom:20px}
+  p{color:var(--dim);margin-bottom:14px}
+  #hero{min-height:100vh;padding-top:18vh}
+  .arch{width:min(420px,32vw);aspect-ratio:3/4;border-radius:999px 999px 28px 28px;background:linear-gradient(#d9dbe0,#9aa0ab);margin-left:auto;box-shadow:0 0 0 1px rgba(255,255,255,.2)}
+  .video{grid-column:1/-1;aspect-ratio:16/9;max-width:780px;border-radius:20px;background:#0b0f14;border:1px solid rgba(255,255,255,.1);display:grid;place-items:center;color:#22b07a}
+  .card{border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.035);border-radius:20px;padding:24px;margin-bottom:16px}
+  #contact .wrap{grid-template-columns:1fr;text-align:center;justify-items:center}
+  footer{position:relative;z-index:1;padding:80px 48px;border-top:1px solid rgba(255,255,255,.08);color:var(--dim)}
+  @media (max-width:899px){.wrap{grid-template-columns:1fr}.arch{width:70vw;margin:24px auto 0}}
+</style>
+</head>
+<body>
+<canvas id="webgl" aria-hidden="true"></canvas>
+<main>
+  <section id="hero" data-scene="core">
+    <div class="wrap">
+      <div class="col">
+        <div class="eyebrow">Senior Software Engineer · Herat, Afghanistan</div>
+        <h1>Mohammad Dawood Saddiqi</h1>
+        <p>I design and ship software that works where people actually are: offline-first, multilingual, built for Afghan businesses. From a bookkeeping app that replaces the shopkeeper's notebook to management systems for pharmacies, agencies and fuel companies.</p>
+      </div>
+      <div class="arch" aria-hidden="true"></div>
+    </div>
+  </section>
+  <section id="about" data-scene="helix">
+    <div class="wrap">
+      <div class="col">
+        <div class="eyebrow">(02) — About</div>
+        <h2>I'm Dawood, a software engineer and founder from Herat.</h2>
+        <p>I build tools for people the tech industry usually forgets: the shopkeeper with a paper notebook, the pharmacy without a server room, the student learning to code on a shared laptop.</p>
+      </div>
+      <div class="card"><pre style="font:14px/1.6 ui-monospace,monospace;color:#cdd3e2">const dawood = {
+  role: "Senior Software Engineer",
+  company: "Ghalib Software Services",
+  base: "Herat, Afghanistan",
+};</pre></div>
+    </div>
+  </section>
+  <section id="expertise" data-scene="lattice">
+    <div class="wrap">
+      <div class="col">
+        <div class="eyebrow">(03) — Expertise</div>
+        <h2>Engineering, end to end.</h2>
+        <div class="card"><p>Mobile apps: Flutter/Dart, offline-first sync, RTL &amp; multilingual UI, Shamsi calendars.</p></div>
+        <div class="card"><p>Web platforms: websites &amp; web apps, front-end to full-stack.</p></div>
+      </div>
+      <div class="col"><div class="card"><p>Business systems: databases, records, reporting, role-based access.</p></div></div>
+    </div>
+  </section>
+  <section id="work" data-scene="knot">
+    <div class="wrap">
+      <div class="col">
+        <div class="eyebrow">(04) — Selected work</div>
+        <h2>Hesab-o-Ketab</h2>
+      </div>
+      <div></div>
+      <div class="video">video placeholder</div>
+    </div>
+  </section>
+  <section id="company" data-scene="galaxy">
+    <div class="wrap">
+      <div></div>
+      <div class="col">
+        <div class="eyebrow">(05) — Company</div>
+        <h2>Ghalib Software Services Company</h2>
+        <p>Your path to the future of technology. Training, software development and digital services, with experienced instructors from Ghalib University.</p>
+      </div>
+    </div>
+  </section>
+  <section id="process" data-scene="wave">
+    <div class="wrap">
+      <div class="col">
+        <div class="eyebrow">(06) — Process</div>
+        <h2>How I work</h2>
+        <p>01 Discover · 02 Architect · 03 Build · 04 Launch &amp; support</p>
+      </div>
+    </div>
+  </section>
+  <section id="contact" data-scene="portal">
+    <div class="wrap">
+      <div class="eyebrow">(07) — Contact</div>
+      <h2>Let's build something that lasts.</h2>
+      <p>Prefer Telegram? I usually reply within a day.</p>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">Footer</footer>
+<script defer src="../assets/vendor/gsap.min.js"></script>
+<script defer src="../assets/vendor/three.min.js"></script>
+<script defer src="../js/scene.js"></script>
+<script>
+  window.addEventListener('load', function () { window.dispatchEvent(new CustomEvent('site:ready')); });
+</script>
+</body>
+</html>

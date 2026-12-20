@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Components test</title>
+<script>document.documentElement.classList.add('js');if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('reduced-motion');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#05060b; --bg-2:#090c16; --bg-3:#0e1322;
+  --panel:rgba(255,255,255,.035); --panel-2:rgba(255,255,255,.06);
+  --line:rgba(255,255,255,.08); --line-2:rgba(255,255,255,.14);
+  --text:#eef1f8; --text-dim:#a3abc0; --text-faint:#6b7389;
+  --blue:#3d6bff; --blue-deep:#1d3fa5; --blue-glow:rgba(61,107,255,.35);
+  --orange:#ff7a1f; --amber:#ffb02e; --orange-glow:rgba(255,122,31,.35);
+  --green:#22b07a; --green-deep:#0f6b47;
+  --grad: linear-gradient(110deg,#3d6bff 0%,#7b5cff 45%,#ff7a1f 100%);
+  --radius:20px; --radius-lg:28px;
+  --ease-out: cubic-bezier(.16,1,.3,1); --ease-in-out: cubic-bezier(.65,0,.35,1);
+  --font-display:'Space Grotesk',system-ui,sans-serif;
+  --font-body:'Inter',system-ui,sans-serif;
+  --font-mono:'JetBrains Mono',ui-monospace,monospace;
+  --font-fa:'Vazirmatn',Tahoma,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.65 var(--font-body);overflow-x:clip}
+.container{max-width:1320px;margin:0 auto;padding-inline:clamp(20px,5vw,48px)}
+section{padding:clamp(96px,14vh,180px) 0;position:relative}
+h2{font:600 clamp(2.4rem,5.5vw,5rem)/.95 var(--font-display);letter-spacing:-.035em;margin:0 0 32px}
+.eyebrow{font:500 12px/1 var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--text-dim);margin:0 0 20px}
+#work{background:radial-gradient(60% 50% at 30% 40%,rgba(34,176,122,.12),transparent 70%)}
+.work-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(32px,4vw,64px);align-items:start}
+@media (max-width:1023px){.work-grid{grid-template-columns:minmax(0,1fr)}}
+#company{background:radial-gradient(50% 50% at 50% 50%,rgba(29,63,165,.18),transparent 70%)}
+.btn{display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 20px;border-radius:999px;border:1px solid var(--line-2);background:var(--panel);color:var(--text);font:500 15px var(--font-body);cursor:pointer;text-decoration:none}
+.thumb{display:block;width:240px;height:auto;border-radius:16px;cursor:zoom-in}
+</style>
+<link rel="stylesheet" href="../css/components.css">
+</head>
+<body>
+<main>
+<section id="hero" style="min-height:260vh"><div class="container"><p class="eyebrow">(00) — Components QA</p><h2>Scroll down to the components.</h2><p style="color:var(--text-dim);max-width:62ch">Spacer section so the player starts out of view.</p></div></section>
+
+<section id="work"><div class="container work-grid">
+<div>
+<div class="hok-player" data-player>
+  <div class="hok-player__frame">
+    <video class="hok-player__video" playsinline preload="none"
+           poster="../assets/video/hesab-poster.webp" aria-label="Hesab-o-Ketab promo video">
+      <source src="../assets/video/hesab-o-ketab.mp4" type="video/mp4">
+    </video>
+    <button class="hok-player__bigplay" type="button" aria-label="Play video">
+      <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+      <span class="hok-player__bigplay-label">Watch the story · 1:00</span>
+    </button>
+    <div class="hok-player__controls" role="group" aria-label="Video controls">
+      <button class="hok-player__btn" data-action="toggle" type="button" aria-label="Play"></button>
+      <span class="hok-player__time" data-time>0:00 / 1:00</span>
+      <div class="hok-player__progress" data-progress role="slider" tabindex="0"
+           aria-label="Seek" aria-valuemin="0" aria-valuemax="60" aria-valuenow="0">
+        <div class="hok-player__buffer" data-buffer></div>
+        <div class="hok-player__bar" data-bar></div>
+        <div class="hok-player__marks" data-marks></div>
+      </div>
+      <button class="hok-player__btn" data-action="mute" type="button" aria-label="Mute"></button>
+      <button class="hok-player__btn" data-action="fullscreen" type="button" aria-label="Fullscreen"></button>
+    </div>
+  </div>
+  <ol class="hok-chapters" data-chapters>
+    <li><button class="hok-chapter" type="button" data-t="0">
+      <img src="../assets/video/chapter-1.webp" alt="" width="400" height="225" loading="lazy" decoding="async">
+      <span class="hok-chapter__time">0:00</span><span class="hok-chapter__label">The notebook problem</span>
+    </button></li>
+    <li><button class="hok-chapter" type="button" data-t="22.5">
+      <img src="../assets/video/chapter-2.webp" alt="" width="400" height="225" loading="lazy" decoding="async">
+      <span class="hok-chapter__time">0:22</span><span class="hok-chapter__label">What if it lived in your pocket?</span>
+    </button></li>
+    <li><button class="hok-chapter" type="button" data-t="25.1">
+      <img src="../assets/video/chapter-3.webp" alt="" width="400" height="225" loading="lazy" decoding="async">
+      <span class="hok-chapter__time">0:25</span><span class="hok-chapter__label">Income &amp; expenses, instantly</span>
+    </button></li>
+    <li><button class="hok-chapter" type="button" data-t="31">
+      <img src="../assets/video/chapter-4.webp" alt="" width="400" height="225" loading="lazy" decoding="async">
+      <span class="hok-chapter__time">0:31</span><span class="hok-chapter__label">AFN &amp; USD, kept separate</span>
+    </button></li>
+    <li><button class="hok-chapter" type="button" data-t="34.5">
+      <img src="../assets/video/chapter-5.webp" alt="" width="400" height="225" loading="lazy" decoding="async">
+      <span class="hok-chapter__time">0:34</span><span class="hok-chapter__label">Debts tracked, even offline</span>
+    </button></li>
+    <li><button class="hok-chapter" type="button" data-t="38.5">
+      <img src="../assets/video/chapter-6.webp" alt="" width="400" height="225" loading="lazy" decoding="async">
+      <span class="hok-chapter__time">0:38</span><span class="hok-chapter__label">Per-project profit</span>
+    </button></li>
+    <li><button class="hok-chapter" type="button" data-t="42.5">
+      <img src="../assets/video/chapter-7.webp" alt="" width="400" height="225" loading="lazy" decoding="async">
+      <span class="hok-chapter__time">0:42</span><span class="hok-chapter__label">Shamsi calendar &amp; reminders</span>
+    </button></li>
+    <li><button class="hok-chapter" type="button" data-t="46.5">
+      <img src="../assets/video/chapter-8.webp" alt="" width="400" height="225" loading="lazy" decoding="async">
+      <span class="hok-chapter__time">0:46</span><span class="hok-chapter__label">PDF &amp; Excel reports</span>
+    </button></li>
+    <li><button class="hok-chapter" type="button" data-t="53">
+      <img src="../assets/video/chapter-9.webp" alt="" width="400" height="225" loading="lazy" decoding="async">
+      <span class="hok-chapter__time">0:53</span><span class="hok-chapter__label">Goodbye, notebook</span>
+    </button></li>
+  </ol>
+</div>
+</div>
+<div>
+<p class="eyebrow">(04) — Selected work</p>
+<h2>Hesab-o-Ketab</h2>
+<p style="color:var(--text-dim)">Case-study text column placeholder. A bookkeeping app that replaces the shopkeeper's notebook.</p>
+<p><a class="btn" href="tel:+93795021888">Get the app: +93 79 502 1888</a> <button class="btn" type="button" data-copy="+93 79 502 1888" id="copy1">Copy number</button></p>
+</div>
+</div></section>
+
+<section id="company"><div class="container">
+<p class="eyebrow">(05) — Company</p>
+<h2>Flip through the brochure</h2>
+<div class="brochure" data-brochure>
+  <div class="brochure__stage" data-stage tabindex="0" aria-roledescription="carousel" aria-label="Ghalib company brochure">
+    <figure class="brochure__slide" data-index="0" aria-roledescription="slide" aria-label="1 of 6: Cover">
+      <img src="../assets/img/brochure-panel-1.webp" alt="Brochure cover: Ghalib Software Services Company" width="666" height="1512" loading="lazy" decoding="async">
+    </figure>
+    <figure class="brochure__slide" data-index="1" aria-roledescription="slide" aria-label="2 of 6: Digital services">
+      <img src="../assets/img/brochure-panel-2.webp" alt="Brochure panel: digital services" width="666" height="1512" loading="lazy" decoding="async">
+    </figure>
+    <figure class="brochure__slide" data-index="2" aria-roledescription="slide" aria-label="3 of 6: Software services">
+      <img src="../assets/img/brochure-panel-3.webp" alt="Brochure panel: software services" width="666" height="1512" loading="lazy" decoding="async">
+    </figure>
+    <figure class="brochure__slide" data-index="3" aria-roledescription="slide" aria-label="4 of 6: Programming &amp; web courses">
+      <img src="../assets/img/brochure-panel-4.webp" alt="Brochure panel: programming and web courses" width="666" height="1512" loading="lazy" decoding="async">
+    </figure>
+    <figure class="brochure__slide" data-index="4" aria-roledescription="slide" aria-label="5 of 6: Computer, accounting &amp; network courses">
+      <img src="../assets/img/brochure-panel-5.webp" alt="Brochure panel: computer, accounting and network courses" width="666" height="1512" loading="lazy" decoding="async">
+    </figure>
+    <figure class="brochure__slide" data-index="5" aria-roledescription="slide" aria-label="6 of 6: Contact &amp; branches">
+      <img src="../assets/img/brochure-panel-6.webp" alt="Brochure panel: contact details and branches" width="666" height="1512" loading="lazy" decoding="async">
+    </figure>
+  </div>
+  <div class="brochure__ui">
+    <button class="brochure__nav" data-dir="-1" type="button" aria-label="Previous panel"></button>
+    <div class="brochure__dots" data-dots></div>
+    <button class="brochure__nav" data-dir="1" type="button" aria-label="Next panel"></button>
+    <button class="brochure__open" data-open-full type="button">View full brochure</button>
+  </div>
+  <p class="brochure__caption" data-caption aria-live="polite"></p>
+</div>
+</div></section>
+
+<section id="misc"><div class="container">
+<p class="eyebrow">(07) — Misc</p>
+<p><button class="btn" type="button" data-copy="ghalib.software.service.company@gmail.com" id="copy2">Copy email</button>
+<button class="btn" type="button" data-copy="Ghalib_Software_Company1" id="copy3">Copy Telegram</button></p>
+<p><img class="thumb" id="lbthumb" src="../assets/img/ghalib-logo-256.webp" alt="Ghalib Software Services Company logo" width="235" height="256" data-lightbox="../assets/img/ghalib-logo.webp" data-lightbox-alt="Ghalib Software Services Company logo"></p>
+<p style="height:40vh"></p>
+</div></section>
+</main>
+<script defer src="../js/components.js"></script>
+</body>
+</html>
