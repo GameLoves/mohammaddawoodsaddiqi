@@ -25,9 +25,9 @@
       property="og:description"
       content="Offline-first, multilingual software built for Afghan businesses. Founder of Ghalib Software Services Company, maker of Hesab-o-Ketab."
     />
-    <meta property="og:image" content="assets/img/og-photo.jpg" />
-    <meta property="og:image:width" content="630" />
-    <meta property="og:image:height" content="630" />
+    <meta property="og:image" content="assets/photo.jpg" />
+    <meta property="og:image:width" content="1237" />
+    <meta property="og:image:height" content="1762" />
     <meta
       property="og:image:alt"
       content="Portrait of Mohammad Dawood Saddiqi"
@@ -44,10 +44,10 @@
       name="twitter:description"
       content="Offline-first, multilingual software built for Afghan businesses. Founder of Ghalib Software Services Company."
     />
-    <meta name="twitter:image" content="assets/img/og-photo.jpg" />
+    <meta name="twitter:image" content="assets/photo.jpg" />
 
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="assets/img/profile-480.jpg" />
+    <link rel="apple-touch-icon" href="assets/icon-192.jpg" />
 
     <script>
       /* Runs before first paint: flag JS, reduced motion and whether the intro should play. */
@@ -81,9 +81,7 @@
     <link
       rel="preload"
       as="image"
-      type="image/webp"
-      imagesrcset="assets/img/profile-480.webp 480w, assets/img/profile-900.webp 900w"
-      imagesizes="(min-width: 1024px) 400px, (min-width: 700px) 380px, 80vw"
+      href="assets/photo.jpg"
       fetchpriority="high"
     />
     <link rel="stylesheet" href="css/style.css" />
@@ -100,7 +98,7 @@
             "alternateName": ["محمد داوود صدیقی", "Dawood Saddiqi"],
             "jobTitle": "Senior Software Engineer",
             "description": "Software engineer and founder of Ghalib Software Services Company in Herat, Afghanistan.",
-            "image": "assets/img/og-photo.jpg",
+            "image": "assets/photo.jpg",
             "telephone": "+93795021888",
             "knowsLanguage": ["fa-AF", "ps", "en"],
             "worksFor": {
@@ -579,31 +577,15 @@
                 <div class="hero-portrait__glow" aria-hidden="true"></div>
                 <div class="hero-portrait__ring" aria-hidden="true"></div>
                 <div class="hero-portrait__arch">
-                  <!-- Cutout variant: add class "is-cutout" to .hero-portrait and point both sources at assets/img/profile-cutout.* (see README) -->
-                  <picture class="hero-portrait__pic">
-                    <source
-                      type="image/webp"
-                      srcset="
-                        assets/img/profile-480.webp 480w,
-                        assets/img/profile-900.webp 900w
-                      "
-                      sizes="(min-width: 1024px) 400px, (min-width: 700px) 380px, 80vw"
-                    />
-                    <img
-                      class="hero-portrait__img"
-                      src="assets/img/profile-900.jpg"
-                      srcset="
-                        assets/img/profile-480.jpg 480w,
-                        assets/img/profile-900.jpg 900w
-                      "
-                      sizes="(min-width: 1024px) 400px, (min-width: 700px) 380px, 80vw"
-                      width="900"
-                      height="900"
-                      alt="Portrait of Mohammad Dawood Saddiqi in a tan blazer and black shirt"
-                      fetchpriority="high"
-                      decoding="async"
-                    />
-                  </picture>
+                  <img
+                    class="hero-portrait__img"
+                    src="assets/photo.jpg"
+                    width="1237"
+                    height="1762"
+                    alt="Portrait of Mohammad Dawood Saddiqi"
+                    fetchpriority="high"
+                    decoding="async"
+                  />
                   <div class="hero-portrait__shade" aria-hidden="true"></div>
                   <span class="hero-portrait__caption" aria-hidden="true"
                     >DS · 34.35°N 62.20°E</span
