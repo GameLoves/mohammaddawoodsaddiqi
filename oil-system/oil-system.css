@@ -90,6 +90,10 @@ figure a:hover img { outline: 2px solid var(--teal); }
 .shots { display: flex; gap: 24px; margin-top: 40px; padding-bottom: 16px; overflow-x: auto; scrollbar-width: thin; }
 .shots li { flex: 0 0 220px; font-size: 14px; color: var(--text-dim); }
 .shots img { margin-bottom: 12px; border-radius: 28px; }
+.shots .is-wide { flex-basis: min(80vw, 560px); }
+.shots .is-wide img { border-radius: 12px; }
+.showcase figure img[height="1039"] { width: min(100%, 300px); margin-inline: auto; border-radius: 28px; }
+.showcase figure img[height="1440"] { max-height: 620px; object-fit: cover; }
 .video-row { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 40px; margin-top: 40px; align-items: start; }
 .film { width: 100%; height: auto; margin-top: 32px; border-radius: 12px; }
 .steps-list { display: grid; gap: 12px; margin-top: 28px; padding-left: 1.4em; list-style: decimal; color: var(--text-dim); }

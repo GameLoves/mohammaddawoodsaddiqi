@@ -1453,7 +1453,7 @@ html.reduced-motion [data-reveal="mask"] > .rv-inner,html.reveal-all [data-revea
 .is-now .timeline__when{ color:var(--green-soft); }
 .timeline h3{ font-family:var(--font-display); font-size:clamp(1.2rem,1.8vw,1.5rem); letter-spacing:-.02em; line-height:1.25; }
 .timeline__org{ margin:4px 0 8px; color:var(--text); }
-.timeline__org + p{ max-width:65ch; color:var(--text-dim); }
+.timeline__org ~ p{ max-width:65ch; color:var(--text-dim); }
 .group-title{ display:flex; gap:12px; align-items:baseline; margin-top:clamp(48px,6vw,80px); font-family:var(--font-display); font-size:clamp(1.4rem,2.2vw,1.9rem); letter-spacing:-.02em; }
 .group-title span{ font-family:var(--font-mono); font-size:14px; color:var(--text-mute); }
 .marks{ display:flex; flex-wrap:wrap; gap:24px 48px; margin-top:28px; }
@@ -1482,7 +1482,7 @@ html.reduced-motion [data-reveal="mask"] > .rv-inner,html.reveal-all [data-revea
 .slider__track{ position:relative; display:flex; gap:20px; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:thin; scrollbar-color:var(--line-2) transparent; padding-bottom:16px; }
 @media (prefers-reduced-motion:no-preference){ .slider__track{ scroll-behavior:smooth; } }
 .product{ --tint:#123b2e; flex:0 0 min(100%,1000px); scroll-snap-align:start; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(24px,4vw,56px); align-items:center; min-height:520px; padding:clamp(24px,4vw,52px); overflow:hidden; border:1px solid var(--line-2); border-radius:var(--radius-lg); background:linear-gradient(120deg,var(--bg-2) 35%,var(--tint)); }
-.product--oil{ --tint:#124349; } .product--zargar{ --tint:#4a3710; } .product--noskha{ --tint:#1b2f63; } .product--academy{ --tint:#143a63; } .product--test{ --tint:#2a2560; }
+.product--oil{ --tint:#124349; } .product--amlak{ --tint:#0b3f4a; } .product--oqab{ --tint:#4a1522; } .product--zargar{ --tint:#4a3710; } .product--noskha{ --tint:#1b2f63; } .product--academy{ --tint:#143a63; } .product--test{ --tint:#2a2560; }
 .product__logo{ display:grid; place-items:center; width:72px; height:72px; margin-bottom:24px; overflow:hidden; border-radius:20px; background:var(--tint); border:1px solid var(--line-2); font:600 1.3rem var(--font-display); }
 .product--hesab .product__logo{ border:0; background:none; }
 .product__title{ margin-top:10px; font-family:var(--font-display); font-size:clamp(2rem,3.6vw,3.2rem); letter-spacing:-.04em; line-height:1.05; }
@@ -1490,13 +1490,14 @@ html.reduced-motion [data-reveal="mask"] > .rv-inner,html.reveal-all [data-revea
 .product__text{ margin-top:16px; max-width:44ch; color:var(--text-dim); }
 .product__links{ display:flex; flex-wrap:wrap; gap:10px; margin-top:24px; }
 .product__policies{ display:flex; flex-wrap:wrap; gap:6px 20px; flex-basis:100%; font-size:15px; }
-.product__shot img{ border-radius:10px; }
-.product--hesab .product__shot{ align-self:start; height:440px; display:flex; justify-content:center; }
-.product--hesab .product__shot img{ width:290px; height:auto; border-radius:34px; align-self:flex-start; }
+.product__shot img{ border-radius:10px; } .product--oqab .product__shot img{ max-height:420px; width:100%; object-fit:cover; } .product__logo img{ width:100%; height:100%; object-fit:cover; }
+:is(.product--hesab,.product--amlak) .product__shot{ align-self:start; height:440px; display:flex; justify-content:center; }
+:is(.product--hesab,.product--amlak) .product__shot img{ width:290px; height:auto; border-radius:34px; align-self:flex-start; }
 .btn[aria-disabled="true"]{ opacity:.65; cursor:not-allowed; }
 @media (max-width:760px){
   .timeline__item{ grid-template-columns:1fr; }
   .product{ grid-template-columns:1fr; align-content:start; min-height:0; }
-  .product--hesab .product__shot{ height:300px; }
+  :is(.product--hesab,.product--amlak) .product__shot{ height:300px; }
 }
-@media (min-width:900px) and (max-width:1180px){ .site-nav__links a{ padding:0 7px; font-size:13px; } .site-nav__name{ display:none; } }
+@media (min-width:900px) and (max-width:1400px){ .site-nav__links a{ padding:0 7px; font-size:13px; } }
+@media (min-width:900px) and (max-width:1180px){ .site-nav__name{ display:none; } }
