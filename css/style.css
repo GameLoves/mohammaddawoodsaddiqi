@@ -350,12 +350,12 @@ html.js.no-preloader .preloader{ display:none; }
 
 @media (max-width:1240px){ .pill--status{ display:none; } }
 @media (max-width:1100px){ .site-nav__links a{ padding:0 10px; } .site-nav__name-dim{ display:none; } }
-@media (max-width:899px){
+@media (max-width:1099px){
   .site-nav__links{ display:none; }
   html.js .burger{ display:block; }
   html.js .site-nav__right .btn{ display:none; }
 }
-@media (max-width:899px){ .site-nav__right{ margin-left:auto; } .site-nav__links + .site-nav__right{ margin-left:auto; } }
+@media (max-width:1099px){ .site-nav__right{ margin-left:auto; } .site-nav__links + .site-nav__right{ margin-left:auto; } }
 @media (max-width:340px){ .site-nav__name{ display:none; } }
 
 /* Mobile menu */
@@ -1499,8 +1499,17 @@ html.reduced-motion [data-reveal="mask"] > .rv-inner,html.reveal-all [data-revea
   .product{ grid-template-columns:1fr; align-content:start; min-height:0; }
   :is(.product--hesab,.product--amlak) .product__shot{ height:300px; }
 }
-.site-nav__links a{ padding:0 10px; }
-.site-nav__links a.is-site{ color:#fff; font-weight:700; white-space:nowrap; }
-@media (min-width:900px) and (max-width:1400px){ .site-nav__links a{ padding:0 7px; font-size:13px; } }
-@media (min-width:900px) and (max-width:1220px){ .site-nav__name{ display:none; } }
-@media (min-width:900px) and (max-width:1060px){ .site-nav__links a{ padding:0 5px; } .site-nav__right{ display:none; } }
+.site-nav__links ul{ align-items:center; }
+.site-nav__links a{ padding:0 8px; }
+/* Links that open another page look like buttons; section links stay plain text. */
+.site-nav__links .is-page{ gap:4px; min-height:38px; margin-left:4px; padding:0 12px; border:1px solid rgba(255,255,255,.55); background:rgba(255,255,255,.1); color:#fff; font-weight:700; white-space:nowrap; transition:background .2s,color .2s; }
+.site-nav__links li:not(:has(.is-page)) + li:has(.is-page){ margin-left:12px; padding-left:12px; border-left:1px solid var(--line-2); }
+.site-nav__links .is-page:hover,.site-nav__links .is-page[aria-current]{ background:#fff; color:#05060b; }
+.is-page .i{ width:1em; height:1em; stroke-width:2.2; }
+.menu__group{ margin:0 0 12px; color:var(--text-dim); font-size:15px; }
+.menu__pages{ display:grid; gap:10px; margin-bottom:36px; }
+.menu__pages li{ border:0; }
+.menu__pages .is-page{ align-items:center; justify-content:space-between; padding:14px 18px; border:1px solid rgba(255,255,255,.55); border-radius:16px; background:rgba(255,255,255,.1); color:#fff; font-size:1.6rem; font-weight:700; }
+.menu__links:not(.menu__pages) a{ font-size:clamp(1.5rem,6.5vw,2.2rem); font-weight:500; color:var(--text-dim); }
+@media (min-width:1100px) and (max-width:1400px){ .site-nav__links a{ padding:0 6px; font-size:13px; } .site-nav__links .is-page{ padding:0 10px; } .site-nav__right{ display:none; } }
+@media (min-width:1100px) and (max-width:1280px){ .site-nav__name{ display:none; } }

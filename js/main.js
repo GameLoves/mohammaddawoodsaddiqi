@@ -355,7 +355,7 @@
       }
     });
     try {
-      var mq = window.matchMedia('(min-width: 900px)');
+      var mq = window.matchMedia('(min-width: 1100px)');
       var onChange = function () { if (mq.matches) closeMenu(false); };
       if (mq.addEventListener) mq.addEventListener('change', onChange); else if (mq.addListener) mq.addListener(onChange);
     } catch (e) {}
