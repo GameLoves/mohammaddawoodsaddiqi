@@ -9,7 +9,7 @@
     <title>Mohammad Dawood Saddiqi: Senior Software Engineer</title>
     <meta
       name="description"
-      content="Mohammad Dawood Saddiqi, senior software engineer and founder of Ghalib Software Services Company in Herat, Afghanistan. Offline-first mobile apps, business systems and engineering training. Maker of Hesab-o-Ketab."
+      content="Mohammad Dawood Saddiqi, senior software engineer and founder of Ghalib Software Services Company in Herat, Afghanistan. Lecturer at Ghalib University and competitive powerlifter. Experience, education, certificates and contact."
     />
     <meta name="author" content="Mohammad Dawood Saddiqi" />
     <meta name="theme-color" content="#05060b" />
@@ -23,7 +23,7 @@
     />
     <meta
       property="og:description"
-      content="Offline-first, multilingual software built for Afghan businesses. Founder of Ghalib Software Services Company, maker of Hesab-o-Ketab."
+      content="Offline-first, multilingual software built for Afghan businesses. Founder of Ghalib Software Services Company and lecturer at Ghalib University."
     />
     <meta property="og:image" content="assets/photo.jpg" />
     <meta property="og:image:width" content="1237" />
@@ -122,17 +122,6 @@
               "addressLocality": "Herat",
               "addressCountry": "AF"
             }
-          },
-          {
-            "@type": "SoftwareApplication",
-            "name": "Hesab-o-Ketab",
-            "alternateName": "حساب و کتاب",
-            "applicationCategory": "FinanceApplication",
-            "operatingSystem": "Android",
-            "description": "Offline bookkeeping for small shopkeepers: income and expenses, AFN and USD kept separate, customer debts, per-project profit, Shamsi calendar, reminders, PDF and Excel reports.",
-            "inLanguage": ["fa-AF", "ps", "en"],
-            "author": { "@id": "#dawood" },
-            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
           }
         ]
       }
@@ -310,6 +299,13 @@
           d="M12 1.5c.7 5.8 4.7 9.8 10.5 10.5-5.8.7-9.8 4.7-10.5 10.5C11.3 16.7 7.3 12.7 1.5 12 7.3 11.3 11.3 7.3 12 1.5z"
         />
       </symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24">
+        <path d="M4 20l1.3-4A8.5 8.5 0 1 1 8.6 19z" />
+        <path d="M9 9.5c0 3 2.500 5.500 5.500 5.500l1-1.800-2-1-.9.8a4.500 4.500 0 0 1-1.600-1.600l.8-.9-1-2z" />
+      </symbol>
+      <symbol id="i-down" viewBox="0 0 24 24">
+        <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+      </symbol>
     </svg>
 
     <a class="skip-link" href="#main">Skip to content</a>
@@ -389,12 +385,12 @@
         <nav class="site-nav__links" aria-label="Primary">
           <ul>
             <li><a href="#about" data-nav-link="about">About</a></li>
-            <li>
-              <a href="#expertise" data-nav-link="expertise">Expertise</a>
-            </li>
-            <li><a href="#work" data-nav-link="work">Products</a></li>
-            <li><a href="#company" data-nav-link="company">Company</a></li>
-            <li><a href="#process" data-nav-link="process">Process</a></li>
+            <li><a href="#experience" data-nav-link="experience">Experience</a></li>
+            <li><a href="#education" data-nav-link="education">Education</a></li>
+            <li><a href="#certificates" data-nav-link="certificates">Certificates</a></li>
+            <li><a href="#sport" data-nav-link="sport">Sport</a></li>
+            <li><a href="#expertise" data-nav-link="expertise">Skills</a></li>
+            <li><a href="products.html">Products</a></li>
             <li><a href="#contact" data-nav-link="contact">Contact</a></li>
           </ul>
           <span class="site-nav__indicator" aria-hidden="true"></span>
@@ -437,32 +433,21 @@
         <p class="eyebrow menu__eyebrow">Menu</p>
         <nav aria-label="Mobile">
           <ol class="menu__links">
-            <li>
-              <a href="#about"><span class="menu__idx">02</span>About</a>
-            </li>
-            <li>
-              <a href="#expertise"
-                ><span class="menu__idx">03</span>Expertise</a
-              >
-            </li>
-            <li>
-              <a href="#work"><span class="menu__idx">04</span>Products</a>
-            </li>
-            <li>
-              <a href="#company"><span class="menu__idx">05</span>Company</a>
-            </li>
-            <li>
-              <a href="#process"><span class="menu__idx">06</span>Process</a>
-            </li>
-            <li>
-              <a href="#contact"><span class="menu__idx">07</span>Contact</a>
-            </li>
+            <li><a href="#about"><span class="menu__idx">01</span>About</a></li>
+            <li><a href="#experience"><span class="menu__idx">02</span>Experience</a></li>
+            <li><a href="#education"><span class="menu__idx">03</span>Education</a></li>
+            <li><a href="#certificates"><span class="menu__idx">04</span>Certificates</a></li>
+            <li><a href="#sport"><span class="menu__idx">05</span>Sport</a></li>
+            <li><a href="#expertise"><span class="menu__idx">06</span>Skills</a></li>
+            <li><a href="products.html"><span class="menu__idx">07</span>Products</a></li>
+            <li><a href="#contact"><span class="menu__idx">08</span>Contact</a></li>
           </ol>
         </nav>
         <div class="menu__foot">
           <a class="menu__action" href="tel:+93795021888"
             ><svg class="i"><use href="#i-phone" /></svg>+93 79 502 1888</a
           >
+          <a class="menu__action" href="https://wa.me/93795021888" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat" /></svg>WhatsApp</a>
           <a
             class="menu__action"
             href="https://t.me/Ghalib_Software_Company1"
@@ -528,14 +513,13 @@
 
             <p class="hero__sub" data-hero-in style="--d: 7">
               I design and ship software that works where people actually are:
-              offline-first, multilingual, built for Afghan businesses. From a
-              bookkeeping app that replaces the shopkeeper's notebook to
-              management systems for pharmacies, agencies and fuel companies,
-              plus training the next engineers in Herat.
+              offline-first, multilingual, built for Afghan businesses. I lecture at
+              Ghalib University, lead a software company and compete in
+              powerlifting.
             </p>
 
             <div class="hero__ctas" data-hero-in style="--d: 8">
-              <a class="btn btn--primary" href="#work" data-magnetic>
+              <a class="btn btn--primary" href="products.html" data-magnetic>
                 <span class="btn__label">See my products</span>
                 <span class="btn__icon" aria-hidden="true"
                   ><svg class="i"><use href="#i-arrow-r" /></svg
@@ -561,12 +545,11 @@
                 >
               </li>
               <li>
-                <span class="pulse pulse--green" aria-hidden="true"></span
-                ><span>Hesab-o-Ketab: live</span>
+                <svg class="i" aria-hidden="true"><use href="#i-file" /></svg><span>34 certificates and awards</span>
               </li>
               <li>
                 <svg class="i" aria-hidden="true"><use href="#i-cap" /></svg
-                ><span>11 courses at Ghalib</span>
+                ><span>Lecturer, Ghalib University</span>
               </li>
             </ul>
           </div>
@@ -735,10 +718,9 @@
                   University.
                 </p>
                 <p>
-                  My own product,
-                  <a class="link" href="#hesab-o-ketab">Hesab-o-Ketab</a>, puts a
-                  shopkeeper's ledger on the phone: offline, in Dari, Pashto and
-                  English, free and without ads.
+                  I also lecture in the Faculty of Computer Science at Ghalib
+                  University, where I earned my own degree. Outside work I train
+                  and compete in powerlifting.
                 </p>
               </div>
             </div>
@@ -772,25 +754,583 @@
 
           <ul class="stats" data-stagger aria-label="By the numbers">
             <li class="stat">
-              <span class="stat__num" data-count="11">11</span
-              ><span class="stat__cap">Training courses at Ghalib</span>
+              <span class="stat__num" data-count="34">34</span
+              ><span class="stat__cap">Certificates and awards</span>
+            </li>
+            <li class="stat">
+              <span class="stat__num" data-count="10">10</span
+              ><span class="stat__cap">First places in strength sport</span>
             </li>
             <li class="stat">
               <span class="stat__num" data-count="3">3</span
-              ><span class="stat__cap"
-                >App languages: Dari · Pashto · English</span
-              >
+              ><span class="stat__cap">Working languages: Dari · Pashto · English</span>
             </li>
             <li class="stat">
-              <span class="stat__num" data-count="2">2</span
-              ><span class="stat__cap">Branches in Herat</span>
-            </li>
-            <li class="stat">
-              <span class="stat__num" data-count="0" data-count-from="24"
-                >0</span
-              ><span class="stat__cap">Ads in Hesab-o-Ketab</span>
+              <span class="stat__num" data-count="152">152</span
+              ><span class="stat__cap">University credits completed</span>
             </li>
           </ul>
+        </div>
+      </section>
+
+
+      <!-- 03 EXPERIENCE -->
+      <section id="experience" class="section" data-scene="lattice" aria-labelledby="experience-title">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow" data-reveal>
+              <span class="eyebrow__idx">(03)</span><span class="eyebrow__rule" aria-hidden="true"></span>Experience
+            </p>
+            <h2 class="section-title" id="experience-title" data-split="words">Work <span class="grad-text">experience</span></h2>
+            <p class="section-lede" data-reveal>I teach at the university, train working professionals and run two software businesses.</p>
+          </header>
+          <ol class="timeline" data-stagger>
+            <li class="timeline__item is-now">
+              <span class="timeline__when">Now</span>
+              <div>
+                <h3>Lecturer</h3>
+                <p class="timeline__org">Ghalib University · Faculty of Computer Science</p>
+                <p>I teach Java, JavaScript, web development, databases and human-computer interaction.</p>
+              </div>
+            </li>
+            <li class="timeline__item is-now">
+              <span class="timeline__when">Now</span>
+              <div>
+                <h3>Founder and lead engineer</h3>
+                <p class="timeline__org">Ghalib Software Services Company</p>
+                <p>I lead the company’s software, digital services and training work in Herat.</p>
+              </div>
+            </li>
+            <li class="timeline__item is-now">
+              <span class="timeline__when">Now</span>
+              <div>
+                <h3>Founder and senior software engineer</h3>
+                <p class="timeline__org">Cyber System Software House</p>
+                <p>I design and build management systems, websites and mobile apps.</p>
+              </div>
+            </li>
+            <li class="timeline__item is-now">
+              <span class="timeline__when">Now</span>
+              <div>
+                <h3>Web development trainer</h3>
+                <p class="timeline__org">NETLINKS · NetCaf programme</p>
+                <p>I teach a front-end development programme in English and Dari.</p>
+              </div>
+            </li>
+            <li class="timeline__item is-now">
+              <span class="timeline__when">Now</span>
+              <div>
+                <h3>Author</h3>
+                <p class="timeline__org">Books and course materials</p>
+                <p>I write programming textbooks, technical guides and slides in English and Dari.</p>
+              </div>
+            </li>
+            <li class="timeline__item">
+              <span class="timeline__when">Feb 2025</span>
+              <div>
+                <h3>Life skills trainer</h3>
+                <p class="timeline__org">FECA and TEDOA</p>
+                <p>I trained young people in a six-day course in Herat.</p>
+              </div>
+            </li>
+            <li class="timeline__item">
+              <span class="timeline__when">Jul 2024</span>
+              <div>
+                <h3>Trainer for government staff</h3>
+                <p class="timeline__org">Herat provincial administration · Ghalib University</p>
+                <p>I taught a two-day course on information systems and electronic archives to human resources staff.</p>
+              </div>
+            </li>
+            <li class="timeline__item">
+              <span class="timeline__when">2023</span>
+              <div>
+                <h3>Research committee member</h3>
+                <p class="timeline__org">Ghalib University · Faculty of Computer Science</p>
+                <p>I served on the faculty’s research committee and assisted the Software Engineering department.</p>
+              </div>
+            </li>
+            <li class="timeline__item">
+              <span class="timeline__when">Dec 2021 – Jun 2022</span>
+              <div>
+                <h3>Intern</h3>
+                <p class="timeline__org">Ghalib University · Software Engineering department</p>
+                <p>The university’s letter commends honesty, integrity and responsibility.</p>
+              </div>
+            </li>
+            <li class="timeline__item">
+              <span class="timeline__when">Until 2023</span>
+              <div>
+                <h3>English teacher</h3>
+                <p class="timeline__org">AIL, AIELS, Barez, Tolo and other institutes</p>
+                <p>I taught English in Herat before moving to software full time.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- 04 EDUCATION -->
+      <section id="education" class="section" data-scene="galaxy" aria-labelledby="education-title">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow" data-reveal>
+              <span class="eyebrow__idx">(04)</span><span class="eyebrow__rule" aria-hidden="true"></span>Education
+            </p>
+            <h2 class="section-title" id="education-title" data-split="words">Where I <span class="grad-text">studied</span></h2>
+            <p class="section-lede" data-reveal>My degree is in software engineering, from Ghalib University in Herat.</p>
+          </header>
+          <ol class="timeline" data-stagger>
+            <li class="timeline__item">
+              <span class="timeline__when">2019 – 2024</span>
+              <div>
+                <h3>Bachelor of Computer Science (BCS), Software Engineering</h3>
+                <p class="timeline__org">Ghalib University, Herat</p>
+                <p>I graduated with an average of 85.79% (“Very Good”), a CGPA of 3.57 and 152 credits. The core courses were taught in English.</p>
+              </div>
+            </li>
+            <li class="timeline__item">
+              <span class="timeline__when">2016</span>
+              <div>
+                <h3>Grade 10 · third in class</h3>
+                <p class="timeline__org">Sultan Ghiyasuddin Ghuri High School, Herat</p>
+                <p>Solar year 1395.</p>
+              </div>
+            </li>
+            <li class="timeline__item">
+              <span class="timeline__when">2012 – 2015</span>
+              <div>
+                <h3>Grades 6 to 9 · first in class in grades 7, 8 and 9</h3>
+                <p class="timeline__org">Ibn Sina Private School, Herat</p>
+                <p>Solar years 1391 to 1394.</p>
+              </div>
+            </li>
+          </ol>
+          <h3 class="group-title" data-reveal>Selected university marks</h3>
+          <ul class="marks" data-stagger>
+            <li><strong>95</strong><span>Network Programming</span></li>
+            <li><strong>94</strong><span>Artificial Intelligence</span></li>
+            <li><strong>95</strong><span>Object Oriented Programming</span></li>
+            <li><strong>90</strong><span>Data Warehousing and Data Mining</span></li>
+            <li><strong>90</strong><span>Advance Web Technology</span></li>
+            <li><strong>92</strong><span>Monograph</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 05 CERTIFICATES -->
+      <section id="certificates" class="section" data-scene="knot" aria-labelledby="certificates-title">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow" data-reveal>
+              <span class="eyebrow__idx">(05)</span><span class="eyebrow__rule" aria-hidden="true"></span>Certificates
+            </p>
+            <h2 class="section-title" id="certificates-title" data-split="words">Certificates and <span class="grad-text">awards</span></h2>
+            <p class="section-lede" data-reveal>Select any certificate to see the original document.</p>
+          </header>
+          <h3 class="group-title" data-reveal>Teaching and professional<span>11</span></h3>
+          <ul class="certs">
+            <li class="cert">
+              <a class="cert__pic" href="assets/certificates/obe-scl-workshop-2025.webp" data-lightbox data-lightbox-group="certs" data-lightbox-alt="Outcome-Based Education &amp; Student-Centered Learning, Ministry of Higher Education · Ghalib University">
+                <img src="assets/certificates/obe-scl-workshop-2025-thumb.webp" alt="Outcome-Based Education &amp; Student-Centered Learning, Ministry of Higher Education · Ghalib University" loading="lazy" decoding="async" />
+              </a>
+              <div class="cert__body">
+                <p class="cert__date">2 – 11 Aug 2025</p>
+                <h4>Outcome-Based Education &amp; Student-Centered Learning</h4>
+                <p class="cert__org">Ministry of Higher Education · Ghalib University</p>
+                <p>Certificate of participation in the ministry’s workshop for university lecturers. No. 424.</p>
+              </div>
+            </li>
+            <li class="cert">
+              <a class="cert__pic" href="assets/certificates/life-skills-trainer-2025.webp" data-lightbox data-lightbox-group="certs" data-lightbox-alt="Trainer, Life Skills Course, FECA and TEDOA">
+                <img src="assets/certificates/life-skills-trainer-2025-thumb.webp" alt="Trainer, Life Skills Course, FECA and TEDOA" loading="lazy" decoding="async" />
+              </a>
+              <div class="cert__body">
+                <p class="cert__date">16 – 21 Feb 2025</p>
+                <h4>Trainer, Life Skills Course</h4>
+                <p class="cert__org">FECA and TEDOA</p>
+                <p>Certificate of appreciation for training young people during the six-day course in Herat.</p>
+              </div>
+            </li>
+            <li class="cert">
+              <a class="cert__pic" href="assets/certificates/graduating-class-2024.webp" data-lightbox data-lightbox-group="certs" data-lightbox-alt="Appreciation from the graduating class, Ghalib University · Computer Science, 17th graduating class">
+                <img src="assets/certificates/graduating-class-2024-thumb.webp" alt="Appreciation from the graduating class, Ghalib University · Computer Science, 17th graduating class" loading="lazy" decoding="async" />
+              </a>
+              <div class="cert__body">
+                <p class="cert__date">18 Dec 2024</p>
+                <h4>Appreciation from the graduating class</h4>
+                <p class="cert__org">Ghalib University · Computer Science, 17th graduating class</p>
+                <p>Presented by the graduates in thanks for teaching and mentoring.</p>
+              </div>
+            </li>
+            <li class="cert">
+              <a class="cert__pic" href="assets/certificates/research-methods-2024.webp" data-lightbox data-lightbox-group="certs" data-lightbox-alt="International Research Methods Workshop, Allameh Tabataba’i University, Tehran, with Ghalib University">
+                <img src="assets/certificates/research-methods-2024-thumb.webp" alt="International Research Methods Workshop, Allameh Tabataba’i University, Tehran, with Ghalib University" loading="lazy" decoding="async" />
+              </a>
+              <div class="cert__body">
+                <p class="cert__date">19 – 21 Aug 2024</p>
+                <h4>International Research Methods Workshop</h4>
+                <p class="cert__org">Allameh Tabataba’i University, Tehran, with Ghalib University</p>
+                <p>Six-hour workshop for Afghan university faculty, taught by scholars from Iran and the Czech Republic.</p>
+              </div>
+            </li>
+            <li class="cert">
+              <a class="cert__pic" href="assets/certificates/information-systems-training-2024.webp" data-lightbox data-lightbox-group="certs" data-lightbox-alt="Trainer, Information Systems and Electronic Archives, Ghalib University · Herat provincial administration">
+                <img src="assets/certificates/information-systems-training-2024-thumb.webp" alt="Trainer, Information Systems and Electronic Archives, Ghalib University · Herat provincial administration" loading="lazy" decoding="async" />
+              </a>
+              <div class="cert__body">
+                <p class="cert__date">22 – 23 Jul 2024</p>
+                <h4>Trainer, Information Systems and Electronic Archives</h4>
+                <p class="cert__org">Ghalib University · Herat provincial administration</p>
+                <p>Certifies that I taught the two-day course for provincial human resources staff.</p>
+              </div>
+            </li>
+            <li class="cert">
+              <a class="cert__pic" href="assets/certificates/research-committee-1402.webp" data-lightbox data-lightbox-group="certs" data-lightbox-alt="Service to the department and research committee, Ghalib University · Faculty of Computer Science">
+                <img src="assets/certificates/research-committee-1402-thumb.webp" alt="Service to the department and research committee, Ghalib University · Faculty of Computer Science" loading="lazy" decoding="async" />
+              </a>
+              <div class="cert__body">
+                <p class="cert__date">Solar year 1402 (2023/24)</p>
+                <h4>Service to the department and research committee</h4>
+                <p class="cert__org">Ghalib University · Faculty of Computer Science</p>
+                <p>Appreciation for my work as an intern in Software Engineering and a member of the research committee.</p>
+              </div>
+            </li>
+            <li class="cert">
+              <a class="cert__pic" href="assets/certificates/internship-2022.webp" data-lightbox data-lightbox-group="certs" data-lightbox-alt="Internship certification letter, Ghalib University">
+                <img src="assets/certificates/internship-2022-thumb.webp" alt="Internship certification letter, Ghalib University" loading="lazy" decoding="async" />
+              </a>
+              <div class="cert__body">
+                <p class="cert__date">Issued 4 Dec 2022</p>
+                <h4>Internship certification letter</h4>
+                <p class="cert__org">Ghalib University</p>
+                <p>Confirms my internship in the Software Engineering department from 19 December 2021 to 18 June 2022.</p>
+              </div>
+            </li>
+            <li class="cert">
+              <a class="cert__pic" href="assets/certificates/cultural-committee.webp" data-lightbox data-lightbox-group="certs" data-lightbox-alt="Commendation for teaching, Ghalib University · Computer Science cultural committee">
+                <img src="assets/certificates/cultural-committee-thumb.webp" alt="Commendation for teaching, Ghalib University · Computer Science cultural committee" loading="lazy" decoding="async" />
+              </a>
+              <div class="cert__body">
+                <p class="cert__date">Undated</p>
+                <h4>Commendation for teaching</h4>
+                <p class="cert__org">Ghalib University · Computer Science cultural committee</p>
+                <p>Recognises service in teaching and guiding students at the faculty.</p>
+              </div>
+            </li>
+            <li class="cert">
+              <a class="cert__pic" href="assets/certificates/teachers-day-2019.webp" data-lightbox data-lightbox-group="certs" data-lightbox-alt="Teacher’s Day plaque, Students of the Professor Sakena Yacoobi education center">
+                <img src="assets/certificates/teachers-day-2019-thumb.webp" alt="Teacher’s Day plaque, Students of the Professor Sakena Yacoobi education center" loading="lazy" decoding="async" />
+              </a>
+              <div class="cert__body">
+                <p class="cert__date">2019</p>
+                <h4>Teacher’s Day plaque</h4>
+                <p class="cert__org">Students of the Professor Sakena Yacoobi education center</p>
+                <p>Given by students to thank me for my teaching.</p>
+              </div>
+            </li>
+            <li class="cert">
+              <a class="cert__pic" href="assets/certificates/tolo-teacher-2016.webp" data-lightbox data-lightbox-group="certs" data-lightbox-alt="Teacher’s letter of appreciation, Tolo Training Center, Herat">
+                <img src="assets/certificates/tolo-teacher-2016-thumb.webp" alt="Teacher’s letter of appreciation, Tolo Training Center, Herat" loading="lazy" decoding="async" />
+              </a>
+              <div class="cert__body">
+                <p class="cert__date">8 Nov 2016</p>
+                <h4>Teacher’s letter of appreciation</h4>
+                <p class="cert__org">Tolo Training Center, Herat</p>
+                <p>Thanks me for my service as a teacher at the center.</p>
+              </div>
+            </li>
+            <li class="cert">
+              <a class="cert__pic" href="assets/certificates/kamyar-academy.webp" data-lightbox data-lightbox-group="certs" data-lightbox-alt="Teacher’s letter of thanks, Kamyar Academy, Herat">
+                <img src="assets/certificates/kamyar-academy-thumb.webp" alt="Teacher’s letter of thanks, Kamyar Academy, Herat" loading="lazy" decoding="async" />
+              </a>
+              <div class="cert__body">
+                <p class="cert__date">Undated</p>
+                <h4>Teacher’s letter of thanks</h4>
+                <p class="cert__org">Kamyar Academy, Herat</p>
+                <p>Recognises dedication to teaching and a friendly learning environment.</p>
+              </div>
+            </li>
+          </ul>
+          <h3 class="group-title" data-reveal>University and courses<span>5</span></h3>
+          <ul class="certs">
+            <li class="cert">
+              <div class="cert__pic cert__pic--text"><svg class="i" aria-hidden="true"><use href="#i-file" /></svg></div>
+              <div class="cert__body">
+                <p class="cert__date">2026</p>
+                <h4>English as medium of instruction</h4>
+                <p class="cert__org">Ghalib University · Faculty of Computer Science</p>
+                <p>Official letter confirming that the core Software Engineering courses, exams and materials were in English.</p>
+              </div>
+            </li>
+            <li class="cert">
+              <a class="cert__pic" href="assets/certificates/third-place-semester-3.webp" data-lightbox data-lightbox-group="certs" data-lightbox-alt="Third place, semester 3, Ghalib University · Faculty of Computer Science">
+                <img src="assets/certificates/third-place-semester-3-thumb.webp" alt="Third place, semester 3, Ghalib University · Faculty of Computer Science" loading="lazy" decoding="async" />
+              </a>
+              <div class="cert__body">
+                <p class="cert__date">Autumn 2020</p>
+                <h4>Third place, semester 3</h4>
+                <p class="cert__org">Ghalib University · Faculty of Computer Science</p>
+                <p>Letter of congratulation for ranking third in the third semester.</p>
+              </div>
+            </li>
+            <li class="cert">
+              <a class="cert__pic" href="assets/certificates/speaking-listening-2014.webp" data-lightbox data-lightbox-group="certs" data-lightbox-alt="English speaking and listening, Tolo-e-Aftab Educational and Cultural Center">
+                <img src="assets/certificates/speaking-listening-2014-thumb.webp" alt="English speaking and listening, Tolo-e-Aftab Educational and Cultural Center" loading="lazy" decoding="async" />
+              </a>
+              <div class="cert__body">
+                <p class="cert__date">5 Mar – 6 May 2014</p>
+                <h4>English speaking and listening</h4>
+                <p class="cert__org">Tolo-e-Aftab Educational and Cultural Center</p>
+                <p>Certificate of completion for the two-month class.</p>
+              </div>
+            </li>
+            <li class="cert">
+              <a class="cert__pic" href="assets/certificates/american-headway-2013.webp" data-lightbox data-lightbox-group="certs" data-lightbox-alt="American Headway English, advanced books, Tolo-e-Aftab Educational and Cultural Center">
+                <img src="assets/certificates/american-headway-2013-thumb.webp" alt="American Headway English, advanced books, Tolo-e-Aftab Educational and Cultural Center" loading="lazy" decoding="async" />
+              </a>
+              <div class="cert__body">
+                <p class="cert__date">15 Jul 2012 – 15 Sep 2013</p>
+                <h4>American Headway English, advanced books</h4>
+                <p class="cert__org">Tolo-e-Aftab Educational and Cultural Center</p>
+                <p>Certificate of completion for the advanced level.</p>
+              </div>
+            </li>
+            <li class="cert">
+              <a class="cert__pic" href="assets/certificates/chemistry.webp" data-lightbox data-lightbox-group="certs" data-lightbox-alt="Chemistry class award, Tolo-e-Aftab Educational and Cultural Center">
+                <img src="assets/certificates/chemistry-thumb.webp" alt="Chemistry class award, Tolo-e-Aftab Educational and Cultural Center" loading="lazy" decoding="async" />
+              </a>
+              <div class="cert__body">
+                <p class="cert__date">Undated</p>
+                <h4>Chemistry class award</h4>
+                <p class="cert__org">Tolo-e-Aftab Educational and Cultural Center</p>
+                <p>Recognises ability, merit and good conduct in the chemistry class.</p>
+              </div>
+            </li>
+          </ul>
+          <h3 class="group-title" data-reveal>School<span>6</span></h3>
+          <ul class="certs">
+            <li class="cert">
+              <a class="cert__pic" href="assets/certificates/grade-10.webp" data-lightbox data-lightbox-group="certs" data-lightbox-alt="Third place, grade 10, Sultan Ghiyasuddin Ghuri High School">
+                <img src="assets/certificates/grade-10-thumb.webp" alt="Third place, grade 10, Sultan Ghiyasuddin Ghuri High School" loading="lazy" decoding="async" />
+              </a>
+              <div class="cert__body">
+                <p class="cert__date">2016 (1395)</p>
+                <h4>Third place, grade 10</h4>
+                <p class="cert__org">Sultan Ghiyasuddin Ghuri High School</p>
+                <p>Appreciation letter for finishing the school year in third place.</p>
+              </div>
+            </li>
+            <li class="cert">
+              <a class="cert__pic" href="assets/certificates/grade-9.webp" data-lightbox data-lightbox-group="certs" data-lightbox-alt="First place, grade 9, Ibn Sina Private School">
+                <img src="assets/certificates/grade-9-thumb.webp" alt="First place, grade 9, Ibn Sina Private School" loading="lazy" decoding="async" />
+              </a>
+              <div class="cert__body">
+                <p class="cert__date">2015 (1394)</p>
+                <h4>First place, grade 9</h4>
+                <p class="cert__org">Ibn Sina Private School</p>
+                <p>Letter of commendation after the midyear exams.</p>
+              </div>
+            </li>
+            <li class="cert">
+              <a class="cert__pic" href="assets/certificates/grade-9-thanks.webp" data-lightbox data-lightbox-group="certs" data-lightbox-alt="Plaque of thanks, grade 9, Ibn Sina Private School">
+                <img src="assets/certificates/grade-9-thanks-thumb.webp" alt="Plaque of thanks, grade 9, Ibn Sina Private School" loading="lazy" decoding="async" />
+              </a>
+              <div class="cert__body">
+                <p class="cert__date">Undated</p>
+                <h4>Plaque of thanks, grade 9</h4>
+                <p class="cert__org">Ibn Sina Private School</p>
+                <p>Given by the school for steady effort through the school years.</p>
+              </div>
+            </li>
+            <li class="cert">
+              <a class="cert__pic" href="assets/certificates/grade-8.webp" data-lightbox data-lightbox-group="certs" data-lightbox-alt="First place, grade 8, Ibn Sina Private School">
+                <img src="assets/certificates/grade-8-thumb.webp" alt="First place, grade 8, Ibn Sina Private School" loading="lazy" decoding="async" />
+              </a>
+              <div class="cert__body">
+                <p class="cert__date">2014 (1393)</p>
+                <h4>First place, grade 8</h4>
+                <p class="cert__org">Ibn Sina Private School</p>
+                <p>Letter of commendation for ranking first in the school year.</p>
+              </div>
+            </li>
+            <li class="cert">
+              <a class="cert__pic" href="assets/certificates/grade-7-annual.webp" data-lightbox data-lightbox-group="certs" data-lightbox-alt="First place, grade 7 annual exams, Ibn Sina Private School">
+                <img src="assets/certificates/grade-7-annual-thumb.webp" alt="First place, grade 7 annual exams, Ibn Sina Private School" loading="lazy" decoding="async" />
+              </a>
+              <div class="cert__body">
+                <p class="cert__date">2013 (1392)</p>
+                <h4>First place, grade 7 annual exams</h4>
+                <p class="cert__org">Ibn Sina Private School</p>
+                <p>Letter of appreciation for ranking first in the annual exams.</p>
+              </div>
+            </li>
+            <li class="cert">
+              <a class="cert__pic" href="assets/certificates/grade-7-midyear.webp" data-lightbox data-lightbox-group="certs" data-lightbox-alt="First place, grade 7 midyear exams, Ibn Sina Private School">
+                <img src="assets/certificates/grade-7-midyear-thumb.webp" alt="First place, grade 7 midyear exams, Ibn Sina Private School" loading="lazy" decoding="async" />
+              </a>
+              <div class="cert__body">
+                <p class="cert__date">2013 (1392)</p>
+                <h4>First place, grade 7 midyear exams</h4>
+                <p class="cert__org">Ibn Sina Private School</p>
+                <p>Plaque of appreciation for ranking first in the midyear exams.</p>
+              </div>
+            </li>
+          </ul>
+
+        </div>
+      </section>
+
+      <!-- 06 SPORT -->
+      <section id="sport" class="section" data-scene="wave" aria-labelledby="sport-title">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow" data-reveal>
+              <span class="eyebrow__idx">(06)</span><span class="eyebrow__rule" aria-hidden="true"></span>Gym &amp; sport
+            </p>
+            <h2 class="section-title" id="sport-title" data-split="words">Strength is a <span class="grad-text">habit</span></h2>
+            <p class="section-lede" data-reveal>I compete in powerlifting and Olympic weightlifting in Herat. These certificates record 10 first places from 2018 to 2023.</p>
+          </header>
+          <ul class="marks" data-stagger>
+            <li><strong>200 kg</strong><span>Deadlift, 2021</span></li>
+            <li><strong>130 kg</strong><span>Bench press, 2020</span></li>
+            <li><strong>165 kg</strong><span>Weightlifting total, 2021</span></li>
+          </ul>
+          <h3 class="group-title" data-reveal>Competition results<span>12</span></h3>
+          <ul class="certs">
+            <li class="cert">
+              <a class="cert__pic" href="assets/certificates/sport-2023-bench-youth.webp" data-lightbox data-lightbox-group="certs" data-lightbox-alt="Bench press · 65 kg class, youth, 27th Herat clubs powerlifting championship">
+                <img src="assets/certificates/sport-2023-bench-youth-thumb.webp" alt="Bench press · 65 kg class, youth, 27th Herat clubs powerlifting championship" loading="lazy" decoding="async" />
+              </a>
+              <div class="cert__body">
+                <p class="cert__date">10 Aug 2023<span class="medal medal--1st">1st</span></p>
+                <h4>Bench press · 65 kg class, youth</h4>
+                <p class="cert__org">27th Herat clubs powerlifting championship</p>
+                <p>First place.</p>
+              </div>
+            </li>
+            <li class="cert">
+              <a class="cert__pic" href="assets/certificates/sport-2023-bench-adult.webp" data-lightbox data-lightbox-group="certs" data-lightbox-alt="Bench press · 68 kg class, adults, 27th Herat clubs powerlifting championship">
+                <img src="assets/certificates/sport-2023-bench-adult-thumb.webp" alt="Bench press · 68 kg class, adults, 27th Herat clubs powerlifting championship" loading="lazy" decoding="async" />
+              </a>
+              <div class="cert__body">
+                <p class="cert__date">10 Aug 2023<span class="medal medal--1st">1st</span></p>
+                <h4>Bench press · 68 kg class, adults</h4>
+                <p class="cert__org">27th Herat clubs powerlifting championship</p>
+                <p>First place, in a second age group at the same championship.</p>
+              </div>
+            </li>
+            <li class="cert">
+              <a class="cert__pic" href="assets/certificates/sport-2023-deadlift.webp" data-lightbox data-lightbox-group="certs" data-lightbox-alt="Deadlift · 62 kg, youth, 25th Herat clubs powerlifting championship">
+                <img src="assets/certificates/sport-2023-deadlift-thumb.webp" alt="Deadlift · 62 kg, youth, 25th Herat clubs powerlifting championship" loading="lazy" decoding="async" />
+              </a>
+              <div class="cert__body">
+                <p class="cert__date">9 – 10 Mar 2023<span class="medal medal--gold">Gold</span></p>
+                <h4>Deadlift · 62 kg, youth</h4>
+                <p class="cert__org">25th Herat clubs powerlifting championship</p>
+                <p>First place and the gold medal.</p>
+              </div>
+            </li>
+            <li class="cert">
+              <a class="cert__pic" href="assets/certificates/sport-2022-bench.webp" data-lightbox data-lightbox-group="certs" data-lightbox-alt="Bench press · 60 kg, master, Herat clubs powerlifting competition">
+                <img src="assets/certificates/sport-2022-bench-thumb.webp" alt="Bench press · 60 kg, master, Herat clubs powerlifting competition" loading="lazy" decoding="async" />
+              </a>
+              <div class="cert__body">
+                <p class="cert__date">21 Jul 2022<span class="medal medal--1st">1st</span></p>
+                <h4>Bench press · 60 kg, master</h4>
+                <p class="cert__org">Herat clubs powerlifting competition</p>
+                <p>First place.</p>
+              </div>
+            </li>
+            <li class="cert">
+              <a class="cert__pic" href="assets/certificates/sport-2021-weightlifting.webp" data-lightbox data-lightbox-group="certs" data-lightbox-alt="Olympic weightlifting · youth, Herat select team weightlifting competition">
+                <img src="assets/certificates/sport-2021-weightlifting-thumb.webp" alt="Olympic weightlifting · youth, Herat select team weightlifting competition" loading="lazy" decoding="async" />
+              </a>
+              <div class="cert__body">
+                <p class="cert__date">31 Dec 2021<span class="medal medal--gold">Gold</span></p>
+                <h4>Olympic weightlifting · youth</h4>
+                <p class="cert__org">Herat select team weightlifting competition</p>
+                <p>First place and the gold medal, with a 165 kg snatch and clean-and-jerk total.</p>
+              </div>
+            </li>
+            <li class="cert">
+              <a class="cert__pic" href="assets/certificates/sport-2021-deadlift.webp" data-lightbox data-lightbox-group="certs" data-lightbox-alt="Deadlift · 200 kg at 60 kg, adults, Herat clubs powerlifting competition">
+                <img src="assets/certificates/sport-2021-deadlift-thumb.webp" alt="Deadlift · 200 kg at 60 kg, adults, Herat clubs powerlifting competition" loading="lazy" decoding="async" />
+              </a>
+              <div class="cert__body">
+                <p class="cert__date">18 – 19 Nov 2021<span class="medal medal--1st">1st</span></p>
+                <h4>Deadlift · 200 kg at 60 kg, adults</h4>
+                <p class="cert__org">Herat clubs powerlifting competition</p>
+                <p>First place with a 200 kg lift, more than three times bodyweight.</p>
+              </div>
+            </li>
+            <li class="cert">
+              <a class="cert__pic" href="assets/certificates/sport-2021-bench.webp" data-lightbox data-lightbox-group="certs" data-lightbox-alt="Bench press · 125 kg at 60 kg, youth, Herat clubs powerlifting competition">
+                <img src="assets/certificates/sport-2021-bench-thumb.webp" alt="Bench press · 125 kg at 60 kg, youth, Herat clubs powerlifting competition" loading="lazy" decoding="async" />
+              </a>
+              <div class="cert__body">
+                <p class="cert__date">18 – 19 Nov 2021<span class="medal medal--1st">1st</span></p>
+                <h4>Bench press · 125 kg at 60 kg, youth</h4>
+                <p class="cert__org">Herat clubs powerlifting competition</p>
+                <p>First place with a 125 kg lift.</p>
+              </div>
+            </li>
+            <li class="cert">
+              <a class="cert__pic" href="assets/certificates/sport-2020-bench-gold.webp" data-lightbox data-lightbox-group="certs" data-lightbox-alt="Bench press · 130 kg at 65 kg, youth, WRPF &amp; WEPF selection, Herat clubs">
+                <img src="assets/certificates/sport-2020-bench-gold-thumb.webp" alt="Bench press · 130 kg at 65 kg, youth, WRPF &amp; WEPF selection, Herat clubs" loading="lazy" decoding="async" />
+              </a>
+              <div class="cert__body">
+                <p class="cert__date">22 Oct 2020<span class="medal medal--gold">Gold</span></p>
+                <h4>Bench press · 130 kg at 65 kg, youth</h4>
+                <p class="cert__org">WRPF &amp; WEPF selection, Herat clubs</p>
+                <p>First place and the gold medal.</p>
+              </div>
+            </li>
+            <li class="cert">
+              <a class="cert__pic" href="assets/certificates/sport-2020-bench-bronze.webp" data-lightbox data-lightbox-group="certs" data-lightbox-alt="Bench press · 115 kg at 65 kg, youth, WRPF &amp; WEPF selection, Herat clubs">
+                <img src="assets/certificates/sport-2020-bench-bronze-thumb.webp" alt="Bench press · 115 kg at 65 kg, youth, WRPF &amp; WEPF selection, Herat clubs" loading="lazy" decoding="async" />
+              </a>
+              <div class="cert__body">
+                <p class="cert__date">22 Oct 2020<span class="medal medal--bronze">Bronze</span></p>
+                <h4>Bench press · 115 kg at 65 kg, youth</h4>
+                <p class="cert__org">WRPF &amp; WEPF selection, Herat clubs</p>
+                <p>Third place and the bronze medal.</p>
+              </div>
+            </li>
+            <li class="cert">
+              <a class="cert__pic" href="assets/certificates/sport-2019-bench.webp" data-lightbox data-lightbox-group="certs" data-lightbox-alt="Bench press · 60 kg, teens, Herat clubs bench press championship">
+                <img src="assets/certificates/sport-2019-bench-thumb.webp" alt="Bench press · 60 kg, teens, Herat clubs bench press championship" loading="lazy" decoding="async" />
+              </a>
+              <div class="cert__body">
+                <p class="cert__date">29 Nov 2019<span class="medal medal--1st">1st</span></p>
+                <h4>Bench press · 60 kg, teens</h4>
+                <p class="cert__org">Herat clubs bench press championship</p>
+                <p>First place.</p>
+              </div>
+            </li>
+            <li class="cert">
+              <a class="cert__pic" href="assets/certificates/sport-2018-fitness-power.webp" data-lightbox data-lightbox-group="certs" data-lightbox-alt="Fitness Power, 4th Western Afghanistan zone competition">
+                <img src="assets/certificates/sport-2018-fitness-power-thumb.webp" alt="Fitness Power, 4th Western Afghanistan zone competition" loading="lazy" decoding="async" />
+              </a>
+              <div class="cert__body">
+                <p class="cert__date">15 Apr 2018<span class="medal medal--1st">1st</span></p>
+                <h4>Fitness Power</h4>
+                <p class="cert__org">4th Western Afghanistan zone competition</p>
+                <p>First place.</p>
+              </div>
+            </li>
+            <li class="cert">
+              <a class="cert__pic" href="assets/certificates/sport-weightlifting-thanks.webp" data-lightbox data-lightbox-group="certs" data-lightbox-alt="Plaque of thanks for service to sport, Herat Weightlifting Federation">
+                <img src="assets/certificates/sport-weightlifting-thanks-thumb.webp" alt="Plaque of thanks for service to sport, Herat Weightlifting Federation" loading="lazy" decoding="async" />
+              </a>
+              <div class="cert__body">
+                <p class="cert__date">Undated</p>
+                <h4>Plaque of thanks for service to sport</h4>
+                <p class="cert__org">Herat Weightlifting Federation</p>
+                <p>Thanks me for my work developing young athletes in Herat.</p>
+              </div>
+            </li>
+          </ul>
+
         </div>
       </section>
 
@@ -804,8 +1344,8 @@
         <div class="container">
           <header class="section-head" data-parallax="0.06">
             <p class="eyebrow" data-reveal>
-              <span class="eyebrow__idx">(03)</span
-              ><span class="eyebrow__rule" aria-hidden="true"></span>Expertise
+              <span class="eyebrow__idx">(07)</span
+              ><span class="eyebrow__rule" aria-hidden="true"></span>Skills
             </p>
             <h2 class="section-title" id="expertise-title" data-split="words">
               Engineering, <span class="grad-text">end to end.</span>
@@ -1055,1202 +1595,6 @@
         </div>
       </section>
 
-      <!-- ===================== 04 WORK ===================== -->
-      <section
-        id="work"
-        class="section work"
-        data-scene="knot"
-        aria-labelledby="work-title"
-      >
-        <div class="container">
-          <header class="section-head section-head--split" data-parallax="0.06">
-            <div>
-              <p class="eyebrow" data-reveal>
-                <span class="eyebrow__idx">(04)</span
-                ><span class="eyebrow__rule" aria-hidden="true"></span>Products
-              </p>
-              <h2 class="section-title" id="work-title" data-split="words">
-                Built for the <span class="grad-text">counter,</span> not the
-                demo.
-              </h2>
-            </div>
-            <p class="section-lede" data-reveal>
-              I built <a class="link" href="#hesab-o-ketab">Hesab-o-Ketab</a>
-              for shopkeepers and <a class="link" href="oil-system/">Oil System</a>
-              for fuel dealers. Both keep working when the connection drops.
-            </p>
-          </header>
-
-          <a class="oil-preview" href="oil-system/" data-reveal>
-            <div>
-              <p class="eyebrow">Business systems · Web app</p>
-              <h3 class="sub-title">Oil System</h3>
-              <p class="oil-preview__summary">
-                Fuel dealers can sell by the ton, barrel or liter, check stock
-                across depots and reconcile cash and hawala payments.
-              </p>
-              <span class="btn btn--ghost">
-                Explore the system
-                <svg class="i" aria-hidden="true"><use href="#i-arrow-r" /></svg>
-              </span>
-            </div>
-            <img
-              src="oil-system/dashboard.png"
-              width="1440"
-              height="1022"
-              loading="lazy"
-              alt="Fuel shop dashboard with sample sales and stock figures"
-            />
-          </a>
-
-          <article class="case" id="hesab-o-ketab" aria-labelledby="hok-title">
-            <span class="hud" aria-hidden="true"></span>
-            <div class="case__glow" aria-hidden="true"></div>
-
-            <header class="case__head">
-              <div class="case__title-wrap">
-                <p class="case__label" data-reveal>
-                  <span class="case__label-num">Case study 01</span
-                  ><span class="case__label-rule" aria-hidden="true"></span
-                  ><span>Android · Flagship product</span>
-                </p>
-                <h3 class="case__title" id="hok-title">
-                  <a href="hesab-o-ketab/privacy-policy/" aria-label="Hesab-o-Ketab privacy policy">Hesab-o-Ketab</a>
-                </h3>
-                <p class="case__fa" lang="fa-AF" dir="rtl" data-reveal="mask">
-                  حساب و کتاب
-                </p>
-              </div>
-              <div class="case__intro" data-reveal>
-                <p class="case__tag-fa" lang="fa-AF" dir="rtl">
-                  «حساب و کتاب شما، در جیب خودتان»
-                </p>
-                <p class="case__tag">Your accounts, in your own pocket.</p>
-                <a class="btn btn--sm btn--ghost case__policy" href="hesab-o-ketab/privacy-policy/">
-                  <span class="btn__label">Read the privacy policy</span>
-                  <svg class="i" aria-hidden="true"><use href="#i-arrow-r" /></svg>
-                </a>
-                <dl class="case__role">
-                  <div>
-                    <dt>Role</dt>
-                    <dd>Product, design &amp; engineering</dd>
-                  </div>
-                  <div>
-                    <dt>Platform</dt>
-                    <dd>Android</dd>
-                  </div>
-                  <div>
-                    <dt>Made in</dt>
-                    <dd>Afghanistan</dd>
-                  </div>
-                </dl>
-              </div>
-            </header>
-
-            <div class="case__body">
-              <div class="case__media" data-reveal data-cursor="Play">
-                <div class="hok-player" data-player>
-                  <div class="hok-player__frame">
-                    <video
-                      class="hok-player__video"
-                      playsinline
-                      preload="none"
-                      poster="assets/video/hesab-poster.webp"
-                      aria-label="Hesab-o-Ketab promo video"
-                    >
-                      <source
-                        src="assets/video/hesab-o-ketab.mp4"
-                        type="video/mp4"
-                      />
-                    </video>
-                    <button
-                      class="hok-player__bigplay"
-                      type="button"
-                      aria-label="Play video"
-                    >
-                      <svg
-                        viewBox="0 0 24 24"
-                        aria-hidden="true"
-                        focusable="false"
-                      >
-                        <path d="M8 5.2v13.6L19 12z" fill="currentColor" />
-                      </svg>
-                      <span class="hok-player__bigplay-label"
-                        >Watch the story · 1:00</span
-                      >
-                    </button>
-                    <div
-                      class="hok-player__controls"
-                      role="group"
-                      aria-label="Video controls"
-                    >
-                      <button
-                        class="hok-player__btn"
-                        data-action="toggle"
-                        type="button"
-                        aria-label="Play"
-                      ></button>
-                      <span class="hok-player__time" data-time
-                        >0:00 / 1:00</span
-                      >
-                      <div
-                        class="hok-player__progress"
-                        data-progress
-                        role="slider"
-                        tabindex="0"
-                        aria-label="Seek"
-                        aria-valuemin="0"
-                        aria-valuemax="60"
-                        aria-valuenow="0"
-                      >
-                        <div class="hok-player__buffer" data-buffer></div>
-                        <div class="hok-player__bar" data-bar></div>
-                        <div class="hok-player__marks" data-marks></div>
-                      </div>
-                      <button
-                        class="hok-player__btn"
-                        data-action="mute"
-                        type="button"
-                        aria-label="Mute"
-                      ></button>
-                      <button
-                        class="hok-player__btn"
-                        data-action="fullscreen"
-                        type="button"
-                        aria-label="Fullscreen"
-                      ></button>
-                    </div>
-                  </div>
-                  <ol class="hok-chapters" data-chapters>
-                    <li>
-                      <button class="hok-chapter" type="button" data-t="0">
-                        <img
-                          src="assets/video/chapter-1.webp"
-                          alt=""
-                          width="400"
-                          height="225"
-                          loading="lazy"
-                          decoding="async"
-                        />
-                        <span class="hok-chapter__time">0:00</span
-                        ><span class="hok-chapter__label"
-                          >The notebook problem</span
-                        >
-                      </button>
-                    </li>
-                    <li>
-                      <button class="hok-chapter" type="button" data-t="22.5">
-                        <img
-                          src="assets/video/chapter-2.webp"
-                          alt=""
-                          width="400"
-                          height="225"
-                          loading="lazy"
-                          decoding="async"
-                        />
-                        <span class="hok-chapter__time">0:22</span
-                        ><span class="hok-chapter__label"
-                          >What if it lived in your pocket?</span
-                        >
-                      </button>
-                    </li>
-                    <li>
-                      <button class="hok-chapter" type="button" data-t="25.1">
-                        <img
-                          src="assets/video/chapter-3.webp"
-                          alt=""
-                          width="400"
-                          height="225"
-                          loading="lazy"
-                          decoding="async"
-                        />
-                        <span class="hok-chapter__time">0:25</span
-                        ><span class="hok-chapter__label"
-                          >Income &amp; expenses, instantly</span
-                        >
-                      </button>
-                    </li>
-                    <li>
-                      <button class="hok-chapter" type="button" data-t="31">
-                        <img
-                          src="assets/video/chapter-4.webp"
-                          alt=""
-                          width="400"
-                          height="225"
-                          loading="lazy"
-                          decoding="async"
-                        />
-                        <span class="hok-chapter__time">0:31</span
-                        ><span class="hok-chapter__label"
-                          >AFN &amp; USD, kept separate</span
-                        >
-                      </button>
-                    </li>
-                    <li>
-                      <button class="hok-chapter" type="button" data-t="34.5">
-                        <img
-                          src="assets/video/chapter-5.webp"
-                          alt=""
-                          width="400"
-                          height="225"
-                          loading="lazy"
-                          decoding="async"
-                        />
-                        <span class="hok-chapter__time">0:34</span
-                        ><span class="hok-chapter__label"
-                          >Debts tracked, even offline</span
-                        >
-                      </button>
-                    </li>
-                    <li>
-                      <button class="hok-chapter" type="button" data-t="38.5">
-                        <img
-                          src="assets/video/chapter-6.webp"
-                          alt=""
-                          width="400"
-                          height="225"
-                          loading="lazy"
-                          decoding="async"
-                        />
-                        <span class="hok-chapter__time">0:38</span
-                        ><span class="hok-chapter__label"
-                          >Per-project profit</span
-                        >
-                      </button>
-                    </li>
-                    <li>
-                      <button class="hok-chapter" type="button" data-t="42.5">
-                        <img
-                          src="assets/video/chapter-7.webp"
-                          alt=""
-                          width="400"
-                          height="225"
-                          loading="lazy"
-                          decoding="async"
-                        />
-                        <span class="hok-chapter__time">0:42</span
-                        ><span class="hok-chapter__label"
-                          >Shamsi calendar &amp; reminders</span
-                        >
-                      </button>
-                    </li>
-                    <li>
-                      <button class="hok-chapter" type="button" data-t="46.5">
-                        <img
-                          src="assets/video/chapter-8.webp"
-                          alt=""
-                          width="400"
-                          height="225"
-                          loading="lazy"
-                          decoding="async"
-                        />
-                        <span class="hok-chapter__time">0:46</span
-                        ><span class="hok-chapter__label"
-                          >PDF &amp; Excel reports</span
-                        >
-                      </button>
-                    </li>
-                    <li>
-                      <button class="hok-chapter" type="button" data-t="53">
-                        <img
-                          src="assets/video/chapter-9.webp"
-                          alt=""
-                          width="400"
-                          height="225"
-                          loading="lazy"
-                          decoding="async"
-                        />
-                        <span class="hok-chapter__time">0:53</span
-                        ><span class="hok-chapter__label"
-                          >Goodbye, notebook</span
-                        >
-                      </button>
-                    </li>
-                  </ol>
-                </div>
-              </div>
-
-              <div class="case__story">
-                <ol class="story" data-stagger>
-                  <li class="story__step">
-                    <span class="story__k">The problem</span>
-                    <p>
-                      Farid runs a small shop in Kabul. Like most shopkeepers in
-                      Afghanistan, he keeps everything in a paper notebook, the
-                      <span lang="fa-AF" class="fa-inline">کتابچه</span>: sales,
-                      expenses, and who owes what.
-                    </p>
-                  </li>
-                  <li class="story__step">
-                    <span class="story__k">The friction</span>
-                    <p>
-                      Then life happens. His hands are busy, tea washes a page
-                      away, a customer asks how much of their debt is left, and
-                      Afghanis get mixed up with dollars.
-                    </p>
-                  </li>
-                  <li class="story__step">
-                    <span class="story__k">The answer</span>
-                    <p>
-                      What if the notebook were always in his pocket?
-                      Hesab-o-Ketab is that notebook: it works fully offline,
-                      keeps AFN and USD apart, and follows the Shamsi calendar
-                      he already plans by.
-                    </p>
-                  </li>
-                </ol>
-
-                <h4 class="case__subhead">Seven things it does well</h4>
-                <ul class="features" data-stagger>
-                  <li>
-                    <span class="features__icon" aria-hidden="true"
-                      ><svg class="i"><use href="#i-ledger" /></svg></span
-                    >Record income &amp; expenses instantly
-                  </li>
-                  <li>
-                    <span class="features__icon" aria-hidden="true"
-                      ><svg class="i"><use href="#i-swap" /></svg></span
-                    >Afghani (AFN) and US Dollar kept separate
-                  </li>
-                  <li>
-                    <span class="features__icon" aria-hidden="true"
-                      ><svg class="i"><use href="#i-users" /></svg></span
-                    >Customer debts tracked, fully offline
-                  </li>
-                  <li>
-                    <span class="features__icon" aria-hidden="true"
-                      ><svg class="i"><use href="#i-brief" /></svg></span
-                    >Per-project income, expenses &amp; profit
-                  </li>
-                  <li>
-                    <span class="features__icon" aria-hidden="true"
-                      ><svg class="i"><use href="#i-calendar" /></svg></span
-                    >Solar Hijri calendar, Hamal to Hoot
-                  </li>
-                  <li>
-                    <span class="features__icon" aria-hidden="true"
-                      ><svg class="i"><use href="#i-bell" /></svg></span
-                    >Reminders before installments fall due
-                  </li>
-                  <li>
-                    <span class="features__icon" aria-hidden="true"
-                      ><svg class="i"><use href="#i-file" /></svg></span
-                    >PDF &amp; Excel reports, plus notes
-                  </li>
-                </ul>
-              </div>
-            </div>
-
-            <div class="case__foot">
-              <ul class="badges" aria-label="Highlights">
-                <li>
-                  <svg class="i" aria-hidden="true"><use href="#i-check" /></svg
-                  >Free
-                </li>
-                <li>
-                  <svg class="i" aria-hidden="true">
-                    <use href="#i-shield" /></svg
-                  >No ads
-                </li>
-                <li>
-                  <svg class="i" aria-hidden="true">
-                    <use href="#i-offline" /></svg
-                  >Works without internet
-                </li>
-                <li>
-                  <svg class="i" aria-hidden="true"><use href="#i-globe" /></svg
-                  >Dari · Pashto · English
-                </li>
-              </ul>
-              <div class="case__cta">
-                <a class="btn btn--green" href="tel:+93795021888" data-magnetic>
-                  <span class="btn__label">Get the app: +93 79 502 1888</span>
-                  <span class="btn__icon" aria-hidden="true"
-                    ><svg class="i"><use href="#i-phone" /></svg
-                    ><svg class="i"><use href="#i-phone" /></svg
-                  ></span>
-                </a>
-                <button
-                  class="icon-btn"
-                  type="button"
-                  data-copy="+93 79 502 1888"
-                  aria-label="Copy phone number +93 79 502 1888"
-                >
-                  <svg class="i" aria-hidden="true"><use href="#i-copy" /></svg>
-                </button>
-              </div>
-            </div>
-          </article>
-
-          <div class="more-work">
-            <h3 class="more-work__title" data-reveal>More from the workshop</h3>
-            <div class="projects">
-              <a
-                class="project-card project-card--ghalib"
-                href="#company"
-                data-tilt
-                data-reveal
-                data-cursor="View"
-              >
-                <div class="project-card__art" aria-hidden="true">
-                  <div class="project-card__zoom">
-                    <picture>
-                      <source
-                        type="image/webp"
-                        srcset="assets/img/ghalib-logo-256.webp"
-                      />
-                      <img
-                        class="project-card__logo"
-                        src="assets/img/ghalib-logo-256.png"
-                        alt=""
-                        width="235"
-                        height="256"
-                        loading="lazy"
-                        decoding="async"
-                      />
-                    </picture>
-                  </div>
-                </div>
-                <div class="project-card__body">
-                  <p class="project-card__meta">
-                    Company · Platform &amp; brand
-                  </p>
-                  <h4 class="project-card__title">Ghalib Software Services</h4>
-                  <p class="project-card__text">
-                    Software, digital services and an academy under one roof in
-                    Herat.
-                  </p>
-                  <span class="project-card__go" aria-hidden="true"
-                    ><svg class="i"><use href="#i-arrow-ur" /></svg
-                  ></span>
-                </div>
-              </a>
-
-              <a
-                class="project-card project-card--systems"
-                href="#services"
-                data-tab-link="software"
-                data-tilt
-                data-reveal
-                data-cursor="View"
-              >
-                <div class="project-card__art" aria-hidden="true">
-                  <div class="project-card__zoom">
-                    <div class="dash">
-                      <div class="dash__side"><i></i><i></i><i></i><i></i></div>
-                      <div class="dash__main">
-                        <div class="dash__kpis">
-                          <span></span><span></span><span></span>
-                        </div>
-                        <div class="dash__bars">
-                          <i style="--h: 42%"></i><i style="--h: 64%"></i
-                          ><i style="--h: 50%"></i><i style="--h: 78%"></i
-                          ><i style="--h: 58%"></i><i style="--h: 88%"></i
-                          ><i style="--h: 70%"></i>
-                        </div>
-                        <div class="dash__rows"><i></i><i></i><i></i></div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="project-card__body">
-                  <p class="project-card__meta">Systems · Databases</p>
-                  <h4 class="project-card__title">
-                    Business management systems
-                  </h4>
-                  <p class="project-card__text">
-                    For pharmacies, agencies, cafés and oil &amp; gas companies:
-                    records, history search and reporting.
-                  </p>
-                  <span class="project-card__go" aria-hidden="true"
-                    ><svg class="i"><use href="#i-arrow-ur" /></svg
-                  ></span>
-                </div>
-              </a>
-
-              <a
-                class="project-card project-card--academy"
-                href="#services"
-                data-tab-link="academy"
-                data-tilt
-                data-reveal
-                data-cursor="View"
-              >
-                <div class="project-card__art" aria-hidden="true">
-                  <div class="project-card__zoom">
-                    <ul class="course-stack">
-                      <li style="--r: -6deg; --x: -18%">Python</li>
-                      <li style="--r: 4deg; --x: 14%">Flutter</li>
-                      <li style="--r: -2deg; --x: -6%">Front-End Web</li>
-                      <li style="--r: 5deg; --x: 20%">Network+</li>
-                      <li style="--r: -4deg; --x: -14%">MTCNA</li>
-                    </ul>
-                  </div>
-                </div>
-                <div class="project-card__body">
-                  <p class="project-card__meta">Education · 11 courses</p>
-                  <h4 class="project-card__title">Ghalib Software Academy</h4>
-                  <p class="project-card__text">
-                    From Python fundamentals to MikroTik routers, with
-                    instructors from Ghalib University.
-                  </p>
-                  <span class="project-card__go" aria-hidden="true"
-                    ><svg class="i"><use href="#i-arrow-ur" /></svg
-                  ></span>
-                </div>
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ===================== 05 COMPANY ===================== -->
-      <section
-        id="company"
-        class="section company"
-        data-scene="galaxy"
-        aria-labelledby="company-title"
-      >
-        <div class="company__bg" aria-hidden="true"></div>
-        <div class="container">
-          <div class="company__grid">
-            <div class="company__brand">
-              <div class="sticker" data-sticker>
-                <div class="sticker__halo" aria-hidden="true"></div>
-                <div class="sticker__orbit" aria-hidden="true"></div>
-                <div class="sticker__dotwrap" aria-hidden="true">
-                  <div class="sticker__dot-x">
-                    <div class="sticker__dot-y">
-                      <span class="sticker__dot"></span>
-                    </div>
-                  </div>
-                </div>
-                <div class="sticker__tilt">
-                  <picture>
-                    <source
-                      type="image/webp"
-                      srcset="assets/img/ghalib-logo.webp"
-                    />
-                    <img
-                      class="sticker__img"
-                      src="assets/img/ghalib-logo.png"
-                      alt="Ghalib Software Services Company logo: a torch over an open book beneath an arch"
-                      width="699"
-                      height="760"
-                      loading="lazy"
-                      decoding="async"
-                    />
-                  </picture>
-                </div>
-              </div>
-              <div class="company__fa-block" data-reveal>
-                <p class="company__fa" lang="fa-AF" dir="rtl">
-                  شرکت خدمات ساخت نرم‌افزاری غالب
-                </p>
-                <p class="company__fa-tag" lang="fa-AF" dir="rtl">
-                  مسیر شما به سوی آینده تکنالوژی
-                </p>
-              </div>
-            </div>
-
-            <div class="company__copy">
-              <p class="eyebrow" data-reveal>
-                <span class="eyebrow__idx">(05)</span
-                ><span class="eyebrow__rule" aria-hidden="true"></span>Company ·
-                Founder &amp; Lead Engineer
-              </p>
-              <h2
-                class="section-title company__title"
-                id="company-title"
-                data-split="words"
-              >
-                Ghalib Software Services
-                <span class="grad-text grad-text--brand">Company</span>
-              </h2>
-              <p class="company__tagline" data-reveal="mask">
-                Your path to the future of technology.
-              </p>
-              <p class="company__intro" data-reveal>
-                Ghalib is the company I founded to close the gap between
-                learning technology and putting it to work. We train people,
-                build software for businesses and institutions, and handle the
-                everyday digital services they depend on, from software licences
-                to international payments. From learning skills to building
-                solutions for your business.
-              </p>
-
-              <ol class="spines" data-spines aria-label="What Ghalib does">
-                <li class="spine spine--blue">
-                  <span class="spine__word">Learn</span
-                  ><span class="spine__note"
-                    >11 courses: programming, web, networking, accounting</span
-                  >
-                </li>
-                <li class="spine spine--orange">
-                  <span class="spine__word">Develop</span
-                  ><span class="spine__note"
-                    >Websites, web apps &amp; mobile apps</span
-                  >
-                </li>
-                <li class="spine spine--blue">
-                  <span class="spine__word">Build</span
-                  ><span class="spine__note"
-                    >Management systems for your business</span
-                  >
-                </li>
-                <li class="spine spine--grey">
-                  <span class="spine__word">Grow</span
-                  ><span class="spine__note"
-                    >Digital services, licences &amp; payments</span
-                  >
-                </li>
-              </ol>
-            </div>
-          </div>
-
-          <!-- Services tabs -->
-          <div class="services" id="services">
-            <div class="services__head">
-              <h3 class="services__title" data-reveal>What we offer</h3>
-              <div
-                class="tabs__list"
-                role="tablist"
-                aria-label="Ghalib services"
-                data-tabs
-              >
-                <button
-                  class="tab"
-                  type="button"
-                  role="tab"
-                  id="tab-software"
-                  aria-controls="panel-software"
-                  aria-selected="true"
-                  data-tab="software"
-                >
-                  <span>Software<span class="tab__x"> services</span></span
-                  ><span class="tab__count">06</span>
-                </button>
-                <button
-                  class="tab"
-                  type="button"
-                  role="tab"
-                  id="tab-digital"
-                  aria-controls="panel-digital"
-                  aria-selected="false"
-                  tabindex="-1"
-                  data-tab="digital"
-                >
-                  <span>Digital<span class="tab__x"> services</span></span
-                  ><span class="tab__count">04</span>
-                </button>
-                <button
-                  class="tab"
-                  type="button"
-                  role="tab"
-                  id="tab-academy"
-                  aria-controls="panel-academy"
-                  aria-selected="false"
-                  tabindex="-1"
-                  data-tab="academy"
-                >
-                  <span>Academy</span><span class="tab__count">11</span>
-                </button>
-                <span class="tabs__ink" aria-hidden="true"></span>
-              </div>
-            </div>
-
-            <div
-              class="tab-panel"
-              id="panel-software"
-              role="tabpanel"
-              aria-labelledby="tab-software"
-              tabindex="0"
-              data-panel="software"
-            >
-              <h4 class="tab-panel__heading">Software services</h4>
-              <p class="tab-panel__lede">Solutions that fit your needs.</p>
-              <ul class="offer-grid">
-                <li class="offer">
-                  <span class="offer__icon" aria-hidden="true"
-                    ><svg class="i"><use href="#i-web" /></svg
-                  ></span>
-                  <h5>Websites &amp; web apps</h5>
-                  <p>
-                    Service and organisational websites, mobile-friendly from
-                    the start.
-                  </p>
-                </li>
-                <li class="offer">
-                  <span class="offer__icon" aria-hidden="true"
-                    ><svg class="i"><use href="#i-db" /></svg
-                  ></span>
-                  <h5>Management systems &amp; databases</h5>
-                  <p>
-                    Record keeping, history search and reporting your staff will
-                    actually use.
-                  </p>
-                </li>
-                <li class="offer">
-                  <span class="offer__icon" aria-hidden="true"
-                    ><svg class="i"><use href="#i-store" /></svg
-                  ></span>
-                  <h5>Business-specific solutions</h5>
-                  <p>
-                    Systems for oil &amp; gas companies, agencies, cafés and
-                    pharmacies.
-                  </p>
-                </li>
-                <li class="offer">
-                  <span class="offer__icon" aria-hidden="true"
-                    ><svg class="i"><use href="#i-mobile" /></svg
-                  ></span>
-                  <h5>Mobile applications</h5>
-                  <p>Design and development of the apps your business needs.</p>
-                </li>
-                <li class="offer">
-                  <span class="offer__icon" aria-hidden="true"
-                    ><svg class="i"><use href="#i-sliders" /></svg
-                  ></span>
-                  <h5>Needs-based development</h5>
-                  <p>
-                    Features, reports and user access defined around the way you
-                    work.
-                  </p>
-                </li>
-                <li class="offer">
-                  <span class="offer__icon" aria-hidden="true"
-                    ><svg class="i"><use href="#i-building" /></svg
-                  ></span>
-                  <h5>Working with institutions</h5>
-                  <p>Requirements analysis, system build and staff training.</p>
-                </li>
-              </ul>
-            </div>
-
-            <div
-              class="tab-panel"
-              id="panel-digital"
-              role="tabpanel"
-              aria-labelledby="tab-digital"
-              tabindex="0"
-              data-panel="digital"
-            >
-              <h4 class="tab-panel__heading">Digital services</h4>
-              <p class="tab-panel__lede">
-                Technology for work, skills for the future.
-              </p>
-              <ul class="offer-grid offer-grid--2">
-                <li class="offer">
-                  <span class="offer__icon" aria-hidden="true"
-                    ><svg class="i"><use href="#i-card" /></svg
-                  ></span>
-                  <h5>Digital services &amp; online payments</h5>
-                  <p>
-                    Premium subscriptions, and buying or renewing online tools
-                    and services.
-                  </p>
-                </li>
-                <li class="offer">
-                  <span class="offer__icon" aria-hidden="true"
-                    ><svg class="i"><use href="#i-key" /></svg
-                  ></span>
-                  <h5>Software licences</h5>
-                  <p>Windows, Office, Photoshop and other software.</p>
-                </li>
-                <li class="offer">
-                  <span class="offer__icon" aria-hidden="true"
-                    ><svg class="i"><use href="#i-send" /></svg
-                  ></span>
-                  <h5>Telegram services</h5>
-                  <p>
-                    Telegram Premium purchase and activation, plus wallet
-                    services.
-                  </p>
-                </li>
-                <li class="offer">
-                  <span class="offer__icon" aria-hidden="true"
-                    ><svg class="i"><use href="#i-globe" /></svg
-                  ></span>
-                  <h5>International payments</h5>
-                  <p>
-                    Visa and Mastercard payments for software, courses, and
-                    computer &amp; network gear.
-                  </p>
-                </li>
-              </ul>
-            </div>
-
-            <div
-              class="tab-panel"
-              id="panel-academy"
-              role="tabpanel"
-              aria-labelledby="tab-academy"
-              tabindex="0"
-              data-panel="academy"
-            >
-              <h4 class="tab-panel__heading">Academy</h4>
-              <p class="tab-panel__lede">
-                Eleven courses across two tracks, taught with experienced
-                instructors from Ghalib University.
-              </p>
-              <div class="academy">
-                <div class="academy__group">
-                  <div class="academy__head">
-                    <h5>Programming &amp; web</h5>
-                    <p class="academy__motto">
-                      From program logic to a finished product.
-                    </p>
-                  </div>
-                  <ul class="courses">
-                    <li class="course">
-                      <span class="course__name">Python</span
-                      ><span class="course__syl"
-                        >Fundamentals, loops, functions, files</span
-                      >
-                    </li>
-                    <li class="course">
-                      <span class="course__name">Java</span
-                      ><span class="course__syl"
-                        >Classes, objects, applications</span
-                      >
-                    </li>
-                    <li class="course">
-                      <span class="course__name">C++</span
-                      ><span class="course__syl">Logic, arrays, OOP</span>
-                    </li>
-                    <li class="course">
-                      <span class="course__name">Front-End Web</span
-                      ><span class="course__syl">HTML, CSS, JavaScript</span>
-                    </li>
-                    <li class="course">
-                      <span class="course__name">Full-Stack Web</span
-                      ><span class="course__syl">Server-side, databases</span>
-                    </li>
-                    <li class="course">
-                      <span class="course__name">Flutter</span
-                      ><span class="course__syl"
-                        >Dart &amp; cross-platform apps</span
-                      >
-                    </li>
-                  </ul>
-                </div>
-                <div class="academy__group">
-                  <div class="academy__head">
-                    <h5>Computer, accounting &amp; networking</h5>
-                    <p class="academy__motto">
-                      From ICDL and QuickBooks to MikroTik routers.
-                    </p>
-                  </div>
-                  <ul class="courses">
-                    <li class="course">
-                      <span class="course__name">ICDL</span
-                      ><span class="course__syl"
-                        >Windows, Word, Excel, Internet, PowerPoint</span
-                      >
-                    </li>
-                    <li class="course">
-                      <span class="course__name">QuickBooks</span
-                      ><span class="course__syl"
-                        >Sales, receipts &amp; payments, financial reports</span
-                      >
-                    </li>
-                    <li class="course">
-                      <span class="course__name">Network+</span
-                      ><span class="course__syl"
-                        >Concepts, equipment, cabling, IP addressing</span
-                      >
-                    </li>
-                    <li class="course">
-                      <span class="course__name">Advanced Network+</span
-                      ><span class="course__syl"
-                        >Wireless, services, security, troubleshooting</span
-                      >
-                    </li>
-                    <li class="course">
-                      <span class="course__name">MTCNA</span
-                      ><span class="course__syl"
-                        >MikroTik routers, internet, routing, firewalls</span
-                      >
-                    </li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Brochure -->
-          <div class="company__brochure">
-            <div class="company__brochure-head">
-              <h3 class="sub-title" data-split="words">
-                Flip through the
-                <span class="grad-text grad-text--brand">brochure</span>
-              </h3>
-              <p data-reveal>
-                Six panels, in Dari. Drag, swipe or use the arrow keys; select
-                the centre panel to zoom in.
-              </p>
-            </div>
-            <div class="company__brochure-stage" data-reveal>
-              <div class="brochure" data-brochure>
-                <div
-                  class="brochure__stage"
-                  data-stage
-                  tabindex="0"
-                  aria-roledescription="carousel"
-                  aria-label="Ghalib company brochure"
-                >
-                  <figure
-                    class="brochure__slide"
-                    data-index="0"
-                    aria-roledescription="slide"
-                    aria-label="1 of 6: Cover"
-                  >
-                    <img
-                      src="assets/img/brochure-panel-1.webp"
-                      alt="Brochure cover: Ghalib Software Services Company"
-                      width="666"
-                      height="1512"
-                      loading="lazy"
-                      decoding="async"
-                    />
-                  </figure>
-                  <figure
-                    class="brochure__slide"
-                    data-index="1"
-                    aria-roledescription="slide"
-                    aria-label="2 of 6: Digital services"
-                  >
-                    <img
-                      src="assets/img/brochure-panel-2.webp"
-                      alt="Brochure panel: digital services, software licences, Telegram services and international payments"
-                      width="664"
-                      height="1512"
-                      loading="lazy"
-                      decoding="async"
-                    />
-                  </figure>
-                  <figure
-                    class="brochure__slide"
-                    data-index="2"
-                    aria-roledescription="slide"
-                    aria-label="3 of 6: Software services"
-                  >
-                    <img
-                      src="assets/img/brochure-panel-3.webp"
-                      alt="Brochure panel: software services, from websites to systems for institutions"
-                      width="664"
-                      height="1506"
-                      loading="lazy"
-                      decoding="async"
-                    />
-                  </figure>
-                  <figure
-                    class="brochure__slide"
-                    data-index="3"
-                    aria-roledescription="slide"
-                    aria-label="4 of 6: Programming &amp; web courses"
-                  >
-                    <img
-                      src="assets/img/brochure-panel-4.webp"
-                      alt="Brochure panel: programming and web development courses, Python to Flutter"
-                      width="660"
-                      height="1506"
-                      loading="lazy"
-                      decoding="async"
-                    />
-                  </figure>
-                  <figure
-                    class="brochure__slide"
-                    data-index="4"
-                    aria-roledescription="slide"
-                    aria-label="5 of 6: Computer, accounting &amp; network courses"
-                  >
-                    <img
-                      src="assets/img/brochure-panel-5.webp"
-                      alt="Brochure panel: computer, accounting and networking courses, ICDL to MTCNA"
-                      width="666"
-                      height="1506"
-                      loading="lazy"
-                      decoding="async"
-                    />
-                  </figure>
-                  <figure
-                    class="brochure__slide"
-                    data-index="5"
-                    aria-roledescription="slide"
-                    aria-label="6 of 6: Contact &amp; branches"
-                  >
-                    <img
-                      src="assets/img/brochure-panel-6.webp"
-                      alt="Brochure panel: contact details and the two branches in Herat"
-                      width="660"
-                      height="1512"
-                      loading="lazy"
-                      decoding="async"
-                    />
-                  </figure>
-                </div>
-                <div class="brochure__ui">
-                  <button
-                    class="brochure__nav"
-                    data-dir="-1"
-                    type="button"
-                    aria-label="Previous panel"
-                  ></button>
-                  <div class="brochure__dots" data-dots></div>
-                  <button
-                    class="brochure__nav"
-                    data-dir="1"
-                    type="button"
-                    aria-label="Next panel"
-                  ></button>
-                  <button class="brochure__open" data-open-full type="button">
-                    View full brochure
-                  </button>
-                </div>
-                <p
-                  class="brochure__caption"
-                  data-caption
-                  aria-live="polite"
-                ></p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Branches -->
-          <div class="branches">
-            <div class="branches__head">
-              <h3 class="sub-title" data-split="words">Visit us in Herat</h3>
-              <p data-reveal>
-                Two branches, one team. Call, message or drop by.
-              </p>
-            </div>
-            <div class="branches__grid" data-stagger>
-              <address class="branch">
-                <span class="branch__num">Branch 01</span>
-                <span class="branch__icon" aria-hidden="true"
-                  ><svg class="i"><use href="#i-pin" /></svg
-                ></span>
-                <strong class="branch__name">Mustawfiat Crossroads</strong>
-                <span class="branch__addr"
-                  >Burj-e-Sadaf, 2nd floor, Office 207, Herat</span
-                >
-                <button
-                  class="chip-btn"
-                  type="button"
-                  data-copy="Mustawfiat Crossroads, Burj-e-Sadaf, 2nd floor, Office 207, Herat"
-                >
-                  <svg class="i" aria-hidden="true"><use href="#i-copy" /></svg
-                  >Copy address
-                </button>
-              </address>
-              <address class="branch">
-                <span class="branch__num">Branch 02</span>
-                <span class="branch__icon" aria-hidden="true"
-                  ><svg class="i"><use href="#i-cap" /></svg
-                ></span>
-                <strong class="branch__name">Ghalib University Herat</strong>
-                <span class="branch__addr"
-                  >Faculty of Computer Science, Herat</span
-                >
-                <button
-                  class="chip-btn"
-                  type="button"
-                  data-copy="Ghalib University Herat, Faculty of Computer Science"
-                >
-                  <svg class="i" aria-hidden="true"><use href="#i-copy" /></svg
-                  >Copy address
-                </button>
-              </address>
-              <div class="quick">
-                <p class="quick__title">Quick actions</p>
-                <ul class="quick__list">
-                  <li class="quick__item">
-                    <a class="quick__link" href="tel:+93795730709"
-                      ><svg class="i" aria-hidden="true">
-                        <use href="#i-phone" /></svg
-                      ><span><small>Office</small>+93 795 730 709</span></a
-                    >
-                    <button
-                      class="icon-btn icon-btn--sm"
-                      type="button"
-                      data-copy="+93 795 730 709"
-                      aria-label="Copy +93 795 730 709"
-                    >
-                      <svg class="i" aria-hidden="true">
-                        <use href="#i-copy" />
-                      </svg>
-                    </button>
-                  </li>
-                  <li class="quick__item">
-                    <a class="quick__link" href="tel:+93794176579"
-                      ><svg class="i" aria-hidden="true">
-                        <use href="#i-phone" /></svg
-                      ><span><small>Office</small>+93 794 176 579</span></a
-                    >
-                    <button
-                      class="icon-btn icon-btn--sm"
-                      type="button"
-                      data-copy="+93 794 176 579"
-                      aria-label="Copy +93 794 176 579"
-                    >
-                      <svg class="i" aria-hidden="true">
-                        <use href="#i-copy" />
-                      </svg>
-                    </button>
-                  </li>
-                  <li class="quick__item">
-                    <a
-                      class="quick__link"
-                      href="https://t.me/Ghalib_Software_Company1"
-                      target="_blank"
-                      rel="noopener"
-                      ><svg class="i" aria-hidden="true">
-                        <use href="#i-send" /></svg
-                      ><span
-                        ><small>Telegram</small>@Ghalib_Software_Company1</span
-                      ></a
-                    >
-                    <button
-                      class="icon-btn icon-btn--sm"
-                      type="button"
-                      data-copy="@Ghalib_Software_Company1"
-                      aria-label="Copy Telegram username"
-                    >
-                      <svg class="i" aria-hidden="true">
-                        <use href="#i-copy" />
-                      </svg>
-                    </button>
-                  </li>
-                  <li class="quick__item">
-                    <a
-                      class="quick__link"
-                      href="mailto:ghalib.software.service.company@gmail.com"
-                      ><svg class="i" aria-hidden="true">
-                        <use href="#i-mail" /></svg
-                      ><span
-                        ><small>Email</small
-                        >ghalib.software.service.company@gmail.com</span
-                      ></a
-                    >
-                    <button
-                      class="icon-btn icon-btn--sm"
-                      type="button"
-                      data-copy="ghalib.software.service.company@gmail.com"
-                      aria-label="Copy email address"
-                    >
-                      <svg class="i" aria-hidden="true">
-                        <use href="#i-copy" />
-                      </svg>
-                    </button>
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
       <!-- ===================== 06 PROCESS ===================== -->
       <section
         id="process"
@@ -2262,7 +1606,7 @@
           <div class="process__track" data-process-track>
             <header class="process__intro">
               <p class="eyebrow" data-reveal>
-                <span class="eyebrow__idx">(06)</span
+                <span class="eyebrow__idx">(08)</span
                 ><span class="eyebrow__rule" aria-hidden="true"></span>Process
               </p>
               <h2 class="section-title" id="process-title" data-split="words">
@@ -2367,7 +1711,7 @@
       >
         <div class="container">
           <p class="eyebrow" data-reveal>
-            <span class="eyebrow__idx">(07)</span
+            <span class="eyebrow__idx">(09)</span
             ><span class="eyebrow__rule" aria-hidden="true"></span>Contact
           </p>
           <div class="contact__hero">
@@ -2429,6 +1773,12 @@
                   <svg class="i" aria-hidden="true"><use href="#i-copy" /></svg
                   >Copy
                 </button>
+              </li>
+              <li class="contact-card" data-spotlight>
+                <span class="contact-card__icon" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-chat" /></svg></span>
+                <span class="contact-card__k">WhatsApp</span>
+                <a class="contact-card__v" href="https://wa.me/93795021888" target="_blank" rel="noopener">+93 79 502 1888</a>
+                <a class="chip-btn" href="https://wa.me/93795021888" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-arrow-ur" /></svg>Open chat</a>
               </li>
               <li class="contact-card" data-spotlight>
                 <span class="contact-card__icon" aria-hidden="true"
@@ -2545,7 +1895,7 @@
                   ></span>
                 </button>
                 <p class="form__alt">
-                  Prefer Telegram? I usually reply within a day.
+                  Prefer WhatsApp or Telegram? I usually reply within a day.
                 </p>
               </div>
               <p class="form__status" data-form-status role="status"></p>
@@ -2564,10 +1914,12 @@
               <p class="footer__k">Index</p>
               <ul>
                 <li><a href="#about">About</a></li>
-                <li><a href="#expertise">Expertise</a></li>
-                <li><a href="#work">Products</a></li>
-                <li><a href="#company">Company</a></li>
-                <li><a href="#process">Process</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#certificates">Certificates</a></li>
+                <li><a href="#sport">Sport</a></li>
+                <li><a href="#expertise">Skills</a></li>
+                <li><a href="products.html">Products</a></li>
                 <li><a href="#contact">Contact</a></li>
               </ul>
             </nav>
@@ -2575,6 +1927,7 @@
               <p class="footer__k">Contact</p>
               <ul>
                 <li><a href="tel:+93795021888">+93 79 502 1888</a></li>
+                <li><a href="https://wa.me/93795021888" target="_blank" rel="noopener">WhatsApp</a></li>
                 <li>
                   <a
                     href="https://t.me/Ghalib_Software_Company1"

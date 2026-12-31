@@ -1,0 +1,2 @@
+# Netlify: keep the original scans private even if the folder is uploaded.
+/Certificates/*  /404.html  404!

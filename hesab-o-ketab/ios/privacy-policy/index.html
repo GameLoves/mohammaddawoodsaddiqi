@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Self-contained on purpose: no scripts, fonts, images or trackers are loaded. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#05060b">
+<meta name="description" content="Privacy policy for the iOS version of Hesab-o-Ketab.">
+<title>Hesab-o-Ketab for iOS: privacy policy</title>
+<link rel="icon" href="data:,">
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #05060b;
+    --surface: #0e1322;
+    --text: #eef1f8;
+    --muted: #a3abc0;
+    --accent: #4fd8a2;
+    --accent-soft: #132e29;
+    --line: #303746;
+    --latin: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Helvetica Neue", Arial, sans-serif;
+    /* System fonts with full Dari and Pashto coverage (ښ ږ ځ څ ټ ډ ړ ګ ې ۍ). */
+    --arabic: "Noto Naskh Arabic", "Noto Sans Arabic", "Segoe UI", Tahoma, "Geeza Pro", "Arial", sans-serif;
+    --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", "Courier New", monospace;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--latin);
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    overflow-wrap: break-word;
+  }
+  :lang(fa), :lang(ps) { font-family: var(--arabic); line-height: 1.95; }
+  .wrap { max-width: 46rem; margin: 0 auto; padding: 0 16px; }
+
+  /* Skip link, visible on keyboard focus only. */
+  .skip { position: absolute; left: -999px; top: 0; background: var(--accent); color: var(--bg); padding: 8px 12px; z-index: 10; }
+  .skip:focus { left: 8px; top: 8px; }
+
+  /* Page header */
+  header.page {
+    background: radial-gradient(ellipse at 80% 0%, #12342b, transparent 64%), var(--surface);
+    border-bottom: 1px solid var(--line);
+    padding: clamp(24px, 5vw, 52px) 0;
+  }
+  .portfolio-link { display: inline-block; margin-bottom: 24px; color: var(--text); text-underline-offset: .25em; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .label { margin: 0 0 10px; color: var(--accent); font-family: var(--mono); font-weight: 600; letter-spacing: .12em; text-transform: uppercase; font-size: .8125rem; }
+  h1 { margin: 0 0 8px; font-size: clamp(2.5rem, 6vw, 4.25rem); line-height: 1.05; letter-spacing: -.045em; }
+  .native { margin: 0 0 24px; color: var(--accent); font-size: 1.5rem; text-align: left; }
+  .facts { display: grid; grid-template-columns: max-content 1fr; gap: 4px 16px; margin: 0; font-size: .9375rem; }
+  .facts dt { color: var(--muted); }
+  .facts dd { margin: 0; min-width: 0; }
+
+  /* Language switcher: plain anchor links, kept in view while scrolling. */
+  nav.langs { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); }
+  nav.langs ul { list-style: none; margin: 0 auto; padding: 8px 16px; max-width: 46rem; display: flex; flex-wrap: wrap; gap: 8px; }
+  nav.langs a {
+    display: inline-block; padding: 6px 14px; border: 1px solid var(--line); border-radius: 999px;
+    background: var(--surface); color: var(--accent); text-decoration: none; font-weight: 600; line-height: 1.5;
+  }
+  nav.langs a:hover, nav.langs a:focus { border-color: var(--accent); background: var(--accent-soft); }
+
+  /* One section per language */
+  main section.policy [id] { scroll-margin-top: 72px; }
+  main section.policy { padding: 32px 0 8px; border-bottom: 1px solid var(--line); scroll-margin-top: 64px; }
+  h2 { margin: 0 0 4px; font-size: 1.5rem; line-height: 1.35; }
+  .meta { margin: 0 0 16px; color: var(--muted); font-size: .9375rem; }
+  h3 { margin: 32px 0 8px; font-size: 1.1875rem; line-height: 1.4; color: var(--accent); }
+  p { margin: 0 0 12px; }
+  ul { margin: 0 0 12px; padding-inline-start: 1.4em; }
+  li { margin: 0 0 8px; }
+  li::marker { color: var(--accent); }
+  .summary { background: var(--surface); border: 1px solid var(--line); border-inline-start: 4px solid var(--accent); border-radius: 12px; padding: 4px 18px 6px; margin: 16px 0; }
+  .summary h3 { margin-top: 12px; }
+  a { color: var(--accent); }
+  code, .ltr-token { font-family: var(--mono); font-size: .9em; direction: ltr; unicode-bidi: isolate; }
+  code { background: var(--accent-soft); border-radius: 4px; padding: 0 .25em; overflow-wrap: anywhere; }
+  .phone { direction: ltr; unicode-bidi: isolate; white-space: nowrap; font-weight: 600; }
+
+  /* Permissions table: two columns, wraps instead of scrolling sideways. */
+  table { width: 100%; border-collapse: collapse; table-layout: fixed; margin: 8px 0 14px; background: var(--surface); font-size: .96875rem; }
+  caption { text-align: start; color: var(--muted); padding: 0 0 6px; font-size: .9375rem; }
+  th, td { border: 1px solid var(--line); padding: 8px 10px; vertical-align: top; text-align: start; }
+  thead th { background: var(--accent-soft); font-weight: 700; }
+  tbody th { width: 38%; font-weight: 600; }
+  tbody th code { display: block; margin-top: 4px; font-weight: 400; font-size: .82em; background: none; padding: 0; color: var(--muted); }
+  .back { margin: 20px 0 0; font-size: .9375rem; }
+  footer { padding: 24px 0 40px; color: var(--muted); font-size: .875rem; }
+
+  @media (max-width: 30rem) {
+    body { font-size: 1rem; }
+    .facts { grid-template-columns: 1fr; gap: 0; }
+    .facts dd { margin-bottom: 6px; }
+    th, td { padding: 6px 8px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+  /* Print: no navigation, black text, each language on new pages. */
+  @media print {
+    :root { color-scheme: light; --bg: #fff; --surface: #fff; --text: #000; --muted: #333; --accent: #000; --accent-soft: #eee; --line: #aaa; }
+    @page { margin: 18mm 16mm; }
+    html { scroll-behavior: auto; }
+    body { background: #fff; color: #000; font-size: 11pt; line-height: 1.5; }
+    :lang(fa), :lang(ps) { line-height: 1.8; }
+    nav.langs, .skip, .back, .portfolio-link { display: none !important; }
+    header.page, .summary, table, code { background: none !important; }
+    header.page { border: 0; padding: 0 0 8pt; }
+    .wrap { max-width: none; padding: 0; }
+    h1, h2, h3, .label, a, .facts dt, .meta, caption, footer, li::marker { color: #000 !important; }
+    a { text-decoration: underline; }
+    a[href^="http"]::after { content: " (" attr(href) ")"; font-size: .9em; }
+    main section.policy { border: 0; padding-top: 0; }
+    main section.policy + section.policy { break-before: page; page-break-before: always; }
+    h2, h3 { break-after: avoid; page-break-after: avoid; }
+    tr, li, .summary { break-inside: avoid; page-break-inside: avoid; }
+    th, td, .summary { border-color: #000; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#en">Skip to the policy</a>
+<header class="page" id="top">
+  <div class="wrap">
+    <a class="portfolio-link" href="../../../products.html">← Back to products</a>
+    <p class="label">Hesab-o-Ketab for iOS</p>
+    <h1>Privacy policy</h1>
+    <p class="native" lang="fa" dir="rtl">حساب و کتاب</p>
+  </div>
+</header>
+<nav class="langs" aria-label="Language">
+  <ul>
+    <li><a href="#en" hreflang="en" lang="en">English</a></li>
+    <li><a href="#fa" hreflang="fa" lang="fa" dir="rtl">دری</a></li>
+  </ul>
+</nav>
+<main class="wrap">
+<section class="policy" id="en" lang="en" dir="ltr" aria-labelledby="en-title">
+  <h2 id="en-title">Privacy Policy</h2>
+  <p class="meta">Hesab-o-Ketab for iOS · Effective 31 December 2026</p>
+  <h3>Status of the app</h3>
+  <p>The iOS version of Hesab-o-Ketab is in development and has not been released. This policy describes how the app is designed to handle information. It will be reviewed against the finished app and updated here before release.</p>
+  <h3>Who is responsible</h3>
+  <p>Hesab-o-Ketab is made by Mohammad Dawood Saddiqi, Cyber System Software House.</p>
+  <h3>Information you enter</h3>
+  <p>The app stores the income, expenses, debts, contracts, people, tasks, reminders, notes and attachments you add. They are stored on your device so that the app can show them, total them and remind you.</p>
+  <h3>Information the developer collects</h3>
+  <p>None. The app has no developer account to sign up for, no advertising, no analytics and no tracking. Your records are not sent to the developer.</p>
+  <h3>Permissions</h3>
+  <p>The app asks before it uses the camera, your photos, notifications, or Face ID or Touch ID. Apple’s system checks your face or fingerprint, and the app receives only the result. You can change permissions in the iOS Settings app.</p>
+  <h3>Sharing and backups</h3>
+  <p>Reports and backup files leave the app when you choose to save or share them. The service you choose then handles the file under its own policy. If you use iCloud Backup, Apple may include the app’s data in your device backup under Apple’s privacy policy.</p>
+  <h3>Keeping and deleting data</h3>
+  <p>Your records stay on the device until you delete them. Deleting the app removes its data from the device. Copies you exported and existing iCloud backups must be deleted separately.</p>
+  <h3>Children</h3>
+  <p>The app is not directed at children, and the developer does not collect information from anyone who uses it.</p>
+  <h3>Changes</h3>
+  <p>Changes to this policy will be published on this page with a new effective date.</p>
+  <h3>Contact</h3>
+  <p>For privacy questions, call, text or send a WhatsApp message to <a class="phone" href="tel:+93795021888" dir="ltr">+93 79 502 1888</a>.</p>
+</section>
+<section class="policy" id="fa" lang="fa-AF" dir="rtl" aria-labelledby="fa-title">
+  <h2 id="fa-title">پالیسی حریم خصوصی</h2>
+  <p class="meta">حساب و کتاب برای iOS · نافذ از ۳۱ دسمبر ۲۰۲۶</p>
+  <h3>وضعیت برنامه</h3>
+  <p>نسخهٔ iOS برنامهٔ «حساب و کتاب» در حال ساخت است و هنوز نشر نشده است. این پالیسی توضیح می‌دهد که برنامه برای نگه‌داری معلومات چگونه طراحی شده است. پیش از نشر، این متن با برنامهٔ نهایی مقایسه و در همین صفحه به‌روز می‌شود.</p>
+  <h3>مسئول برنامه</h3>
+  <p>«حساب و کتاب» را محمد داوود صدیقی، <span dir="ltr">Cyber System Software House</span>، ساخته است.</p>
+  <h3>معلوماتی که شما ثبت می‌کنید</h3>
+  <p>برنامه عواید، مصارف، قرض‌ها، قراردادها، اشخاص، وظایف، یادآوری‌ها، یادداشت‌ها و ضمیمه‌های شما را در دستگاه خودتان نگه می‌دارد تا آن‌ها را نشان دهد، جمع کند و به شما یادآوری کند.</p>
+  <h3>معلوماتی که توسعه‌دهنده جمع می‌کند</h3>
+  <p>هیچ. برنامه به ثبت‌نام نزد توسعه‌دهنده نیاز ندارد و اعلان، تحلیل استفاده و ردیابی ندارد. ثبت‌های شما به توسعه‌دهنده فرستاده نمی‌شود.</p>
+  <h3>اجازه‌ها</h3>
+  <p>برنامه پیش از استفاده از کمره، عکس‌ها، اطلاعیه‌ها، Face ID یا Touch ID از شما اجازه می‌گیرد. سیستم اپل چهره یا نشان انگشت را بررسی می‌کند و برنامه تنها نتیجه را دریافت می‌کند. اجازه‌ها را می‌توانید در تنظیمات iOS تغییر دهید.</p>
+  <h3>اشتراک‌گذاری و نسخهٔ احتیاطی</h3>
+  <p>گزارش‌ها و فایل‌های احتیاطی زمانی از برنامه بیرون می‌روند که خودتان آن‌ها را ذخیره یا شریک کنید. پس از آن، پالیسی خدمتی که انتخاب کرده‌اید بر فایل تطبیق می‌شود. اگر از iCloud Backup استفاده کنید، ممکن است اپل معلومات برنامه را مطابق پالیسی خود در نسخهٔ احتیاطی دستگاه شامل کند.</p>
+  <h3>نگه‌داری و حذف</h3>
+  <p>ثبت‌ها تا زمانی که آن‌ها را حذف کنید در دستگاه می‌مانند. با حذف برنامه، معلومات آن از دستگاه پاک می‌شود. فایل‌های صادرشده و نسخه‌های موجود در iCloud را باید جداگانه حذف کنید.</p>
+  <h3>کودکان</h3>
+  <p>این برنامه برای کودکان ساخته نشده است و توسعه‌دهنده از هیچ استفاده‌کننده‌ای معلومات جمع نمی‌کند.</p>
+  <h3>تغییرات</h3>
+  <p>تغییرات این پالیسی با تاریخ جدید در همین صفحه نشر می‌شود.</p>
+  <h3>تماس</h3>
+  <p>برای پرسش‌های حریم خصوصی تماس بگیرید یا در واتساپ پیام بفرستید: <a class="phone" href="tel:+93795021888" dir="ltr">+93 79 502 1888</a></p>
+</section>
+</main>
+</body>
+</html>

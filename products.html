@@ -1,0 +1,1466 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Products · Mohammad Dawood Saddiqi</title>
+    <meta
+      name="description"
+      content="Apps and business systems by Mohammad Dawood Saddiqi: Hesab-o-Ketab, Naft System, Zargar System, NoskhaOnline, Islamic Online Academy and Islamic Online Test Center."
+    />
+    <meta name="author" content="Mohammad Dawood Saddiqi" />
+    <meta name="theme-color" content="#05060b" />
+    <meta name="color-scheme" content="dark" />
+
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content="profile" />
+    <meta
+      property="og:title"
+      content="Products · Mohammad Dawood Saddiqi"
+    />
+    <meta
+      property="og:description"
+      content="Offline-first, multilingual software built for Afghan businesses. Founder of Ghalib Software Services Company, maker of Hesab-o-Ketab."
+    />
+    <meta property="og:image" content="assets/photo.jpg" />
+    <meta property="og:image:width" content="1237" />
+    <meta property="og:image:height" content="1762" />
+    <meta
+      property="og:image:alt"
+      content="Portrait of Mohammad Dawood Saddiqi"
+    />
+    <meta property="og:locale" content="en_US" />
+    <meta property="profile:first_name" content="Mohammad Dawood" />
+    <meta property="profile:last_name" content="Saddiqi" />
+    <meta name="twitter:card" content="summary" />
+    <meta
+      name="twitter:title"
+      content="Products · Mohammad Dawood Saddiqi"
+    />
+    <meta
+      name="twitter:description"
+      content="Offline-first, multilingual software built for Afghan businesses. Founder of Ghalib Software Services Company."
+    />
+    <meta name="twitter:image" content="assets/photo.jpg" />
+
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/icon-192.jpg" />
+
+    <script>
+      /* Runs before first paint: flag JS, reduced motion and whether the intro should play. */
+      (function () {
+        var d = document.documentElement,
+          rm = false,
+          seen = false;
+        d.classList.add("js");
+        try {
+          rm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        } catch (e) {}
+        if (rm) d.classList.add("reduced-motion");
+        try {
+          seen = sessionStorage.getItem("ds:intro") === "1";
+        } catch (e) {}
+        if (rm || seen) d.classList.add("no-preloader");
+        /* Safety net: if main.js never boots, never leave content hidden. */
+        window.setTimeout(function () {
+          if (!window.__siteBooted) d.classList.add("reveal-all", "is-loaded");
+        }, 4000);
+      })();
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&family=Vazirmatn:wght@400;500;700&display=swap"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/components.css" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "#dawood",
+            "name": "Mohammad Dawood Saddiqi",
+            "alternateName": ["محمد داوود صدیقی", "Dawood Saddiqi"],
+            "jobTitle": "Senior Software Engineer",
+            "description": "Software engineer and founder of Ghalib Software Services Company in Herat, Afghanistan.",
+            "image": "assets/photo.jpg",
+            "telephone": "+93795021888",
+            "knowsLanguage": ["fa-AF", "ps", "en"],
+            "worksFor": {
+              "@type": "Organization",
+              "@id": "#ghalib",
+              "name": "Ghalib Software Services Company",
+              "alternateName": "شرکت خدمات ساخت نرم‌افزاری غالب",
+              "slogan": "Your path to the future of technology",
+              "email": "ghalib.software.service.company@gmail.com",
+              "telephone": ["+93795730709", "+93794176579"],
+              "logo": "assets/img/ghalib-logo.png",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Mustawfiat Crossroads, Burj-e-Sadaf, 2nd floor, Office 207",
+                "addressLocality": "Herat",
+                "addressCountry": "AF"
+              }
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Herat",
+              "addressCountry": "AF"
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <canvas id="webgl" aria-hidden="true"></canvas>
+    <div class="webgl-fallback" aria-hidden="true"><i></i><i></i><i></i></div>
+
+    <!-- Icon sprite: 24px grid, 1.5px stroke -->
+    <svg
+      class="sprite"
+      xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <symbol id="i-arrow-ur" viewBox="0 0 24 24">
+        <path d="M7 17 17 7M8.5 7H17v8.5" />
+      </symbol>
+      <symbol id="i-arrow-r" viewBox="0 0 24 24">
+        <path d="M4.5 12h15M13.5 6l6 6-6 6" />
+      </symbol>
+      <symbol id="i-arrow-up" viewBox="0 0 24 24">
+        <path d="M12 19.5v-15M6 10.5l6-6 6 6" />
+      </symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24">
+        <path
+          d="M5.5 3.5h3l1.8 4.6-2.3 1.4a11 11 0 0 0 6.5 6.5l1.4-2.3 4.6 1.8v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 3.5 5.7a2 2 0 0 1 2-2.2z"
+        />
+      </symbol>
+      <symbol id="i-send" viewBox="0 0 24 24">
+        <path d="M21 3 10.5 13.5" />
+        <path d="M21 3 14.5 21l-4-7.5L3 9.5z" />
+      </symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24">
+        <rect x="3" y="5" width="18" height="14" rx="2.5" />
+        <path d="m3.5 7 8.5 6 8.5-6" />
+      </symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24">
+        <path
+          d="M12 21s-6.5-5.8-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 15.2 12 21 12 21z"
+        />
+        <circle cx="12" cy="9.8" r="2.4" />
+      </symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24">
+        <rect x="8.5" y="8.5" width="11.5" height="11.5" rx="2.2" />
+        <path
+          d="M15.5 8.5V6.2A2.2 2.2 0 0 0 13.3 4H6.2A2.2 2.2 0 0 0 4 6.2v7.1a2.2 2.2 0 0 0 2.2 2.2h2.3"
+        />
+      </symbol>
+      <symbol id="i-check" viewBox="0 0 24 24">
+        <path d="m5 12.5 4.5 4.5L19 7.5" />
+      </symbol>
+      <symbol id="i-mobile" viewBox="0 0 24 24">
+        <rect x="6.5" y="2.5" width="11" height="19" rx="2.5" />
+        <path d="M10.5 18.5h3" />
+      </symbol>
+      <symbol id="i-web" viewBox="0 0 24 24">
+        <rect x="3" y="4" width="18" height="16" rx="2.5" />
+        <path d="M3 9h18M6.5 6.5h.01M9 6.5h.01M7.5 13.5l2 2-2 2M12 17.5h4" />
+      </symbol>
+      <symbol id="i-db" viewBox="0 0 24 24">
+        <ellipse cx="12" cy="5.5" rx="7.5" ry="2.5" />
+        <path
+          d="M4.5 5.5v13c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5v-13M4.5 12c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5"
+        />
+      </symbol>
+      <symbol id="i-cap" viewBox="0 0 24 24">
+        <path d="M2.5 9 12 4.5 21.5 9 12 13.5z" />
+        <path
+          d="M6.5 11v4.8c0 1.6 2.5 3.2 5.5 3.2s5.5-1.6 5.5-3.2V11M21.5 9v5"
+        />
+      </symbol>
+      <symbol id="i-code" viewBox="0 0 24 24">
+        <path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14" />
+      </symbol>
+      <symbol id="i-ledger" viewBox="0 0 24 24">
+        <path d="M4 4.5v15h16" />
+        <path d="m7.5 15 3.5-4 3 2.5 5-6" />
+      </symbol>
+      <symbol id="i-swap" viewBox="0 0 24 24">
+        <path d="M4 8h15M15 4l4 4-4 4M20 16H5M9 12l-4 4 4 4" />
+      </symbol>
+      <symbol id="i-offline" viewBox="0 0 24 24">
+        <path d="M3.5 3.5l17 17" />
+        <path
+          d="M9 6.3A6 6 0 0 1 17.7 10a4 4 0 0 1 2.6 6.4M16.5 18H7a4.5 4.5 0 0 1-1.6-8.7"
+        />
+      </symbol>
+      <symbol id="i-brief" viewBox="0 0 24 24">
+        <rect x="3" y="7" width="18" height="13" rx="2.2" />
+        <path
+          d="M9 7V5.2A1.7 1.7 0 0 1 10.7 3.5h2.6A1.7 1.7 0 0 1 15 5.2V7M3 12.5h18"
+        />
+      </symbol>
+      <symbol id="i-calendar" viewBox="0 0 24 24">
+        <rect x="3.5" y="5" width="17" height="15.5" rx="2.2" />
+        <path
+          d="M3.5 10h17M8 3v4M16 3v4M8 14h.01M12 14h.01M16 14h.01M8 17h.01M12 17h.01"
+        />
+      </symbol>
+      <symbol id="i-file" viewBox="0 0 24 24">
+        <path
+          d="M14 3H7.2A2.2 2.2 0 0 0 5 5.2v13.6A2.2 2.2 0 0 0 7.2 21h9.6a2.2 2.2 0 0 0 2.2-2.2V8z"
+        />
+        <path d="M14 3v5h5M9 13h6M9 17h4" />
+      </symbol>
+      <symbol id="i-users" viewBox="0 0 24 24">
+        <circle cx="9" cy="8" r="3.5" />
+        <path d="M2.5 20a6.5 6.5 0 0 1 13 0" />
+        <path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14a6.5 6.5 0 0 1 3.5 6" />
+      </symbol>
+      <symbol id="i-sliders" viewBox="0 0 24 24">
+        <path d="M4 7h9M17 7h3M4 17h3M11 17h9" />
+        <circle cx="15" cy="7" r="2" />
+        <circle cx="9" cy="17" r="2" />
+      </symbol>
+      <symbol id="i-building" viewBox="0 0 24 24">
+        <path d="M3 20.5h18M5 20.5V10l7-5.5 7 5.5v10.5" />
+        <path d="M9.5 20.5v-5.5h5v5.5M9 11h.01M15 11h.01" />
+      </symbol>
+      <symbol id="i-store" viewBox="0 0 24 24">
+        <path
+          d="M4.5 11v9.5h15V11M3 8.5 5 4h14l2 4.5a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0z"
+        />
+        <path d="M10 20.5v-5h4v5" />
+      </symbol>
+      <symbol id="i-card" viewBox="0 0 24 24">
+        <rect x="2.5" y="5" width="19" height="14" rx="2.2" />
+        <path d="M2.5 10h19M6 15h4" />
+      </symbol>
+      <symbol id="i-key" viewBox="0 0 24 24">
+        <circle cx="8" cy="15.5" r="4" />
+        <path d="m11 12.5 8.5-8.5M16 7.5l2.5 2.5M13.8 9.7l2 2" />
+      </symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" />
+        <path
+          d="M3 12h18M12 3c2.4 2.6 3.7 5.6 3.7 9s-1.3 6.4-3.7 9c-2.4-2.6-3.7-5.6-3.7-9S9.6 5.6 12 3z"
+        />
+      </symbol>
+      <symbol id="i-network" viewBox="0 0 24 24">
+        <rect x="9" y="3" width="6" height="5" rx="1.2" />
+        <rect x="3" y="16" width="6" height="5" rx="1.2" />
+        <rect x="15" y="16" width="6" height="5" rx="1.2" />
+        <path d="M12 8v4M6 16v-2.5h12V16" />
+      </symbol>
+      <symbol id="i-search" viewBox="0 0 24 24">
+        <circle cx="11" cy="11" r="6.5" />
+        <path d="m20 20-4.4-4.4" />
+      </symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24">
+        <path d="m12 3.5 9 4.8-9 4.8-9-4.8z" />
+        <path d="m3 12.5 9 4.8 9-4.8M3 16.5l9 4.8 9-4.8" />
+      </symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24">
+        <path
+          d="M12 3 4.5 6v5.5c0 4.6 3.2 8 7.5 9.5 4.3-1.5 7.5-4.9 7.5-9.5V6z"
+        />
+        <path d="m9 12 2.2 2.2L15.5 10" />
+      </symbol>
+      <symbol id="i-bell" viewBox="0 0 24 24">
+        <path d="M6 16.5v-5.3a6 6 0 0 1 12 0v5.3l1.5 2h-15z" />
+        <path d="M10 20.5a2 2 0 0 0 4 0" />
+      </symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" />
+        <path d="M12 7v5l3.2 2" />
+      </symbol>
+      <symbol id="i-play" viewBox="0 0 24 24">
+        <path d="M8 5.2v13.6L19 12z" />
+      </symbol>
+      <symbol id="i-spark" viewBox="0 0 24 24">
+        <path
+          d="M12 1.5c.7 5.8 4.7 9.8 10.5 10.5-5.8.7-9.8 4.7-10.5 10.5C11.3 16.7 7.3 12.7 1.5 12 7.3 11.3 11.3 7.3 12 1.5z"
+        />
+      </symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24">
+        <path d="M4 20l1.3-4A8.5 8.5 0 1 1 8.6 19z" />
+        <path d="M9 9.5c0 3 2.500 5.500 5.500 5.500l1-1.800-2-1-.9.8a4.500 4.500 0 0 1-1.600-1.600l.8-.9-1-2z" />
+      </symbol>
+      <symbol id="i-down" viewBox="0 0 24 24">
+        <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+      </symbol>
+    </svg>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="progress" aria-hidden="true">
+      <span class="progress__bar"></span>
+    </div>
+
+    <!-- Navigation -->
+    <header class="site-nav" data-nav>
+      <div class="site-nav__inner">
+        <a
+          class="site-nav__logo"
+          href="index.html"
+          aria-label="Dawood Saddiqi, portfolio home"
+        >
+          <svg class="monogram" viewBox="0 0 48 48" aria-hidden="true">
+            <defs>
+              <linearGradient id="mg-grad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#3d6bff" />
+                <stop offset=".5" stop-color="#7b5cff" />
+                <stop offset="1" stop-color="#ff7a1f" />
+              </linearGradient>
+            </defs>
+            <rect
+              x="1"
+              y="1"
+              width="46"
+              height="46"
+              rx="14"
+              fill="none"
+              stroke="url(#mg-grad)"
+              stroke-width="1.5"
+            />
+            <path
+              d="M11.5 15h6.2c5.4 0 8.8 3.6 8.8 9s-3.4 9-8.8 9h-6.2z"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.4"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M37.2 17.6c-.9-1.7-2.6-2.8-5-2.8-2.9 0-4.8 1.5-4.8 3.8 0 5.3 10.2 3 10.2 9 0 2.6-2.2 4.6-5.6 4.6-2.7 0-4.7-1.2-5.6-3.2"
+              fill="none"
+              stroke="url(#mg-grad)"
+              stroke-width="2.4"
+              stroke-linecap="round"
+            />
+          </svg>
+          <span class="site-nav__name"
+            >Dawood<span class="site-nav__name-dim"> Saddiqi</span></span
+          >
+        </a>
+
+        <nav class="site-nav__links" aria-label="Primary">
+          <ul>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#experience">Experience</a></li>
+            <li><a href="index.html#education">Education</a></li>
+            <li><a href="index.html#certificates">Certificates</a></li>
+            <li><a href="index.html#sport">Sport</a></li>
+            <li><a href="index.html#expertise">Skills</a></li>
+            <li><a href="products.html" class="is-active" aria-current="page">Products</a></li>
+            <li><a href="#contact" data-nav-link="contact">Contact</a></li>
+          </ul>
+          <span class="site-nav__indicator" aria-hidden="true"></span>
+        </nav>
+
+        <div class="site-nav__right">
+          <span class="pill pill--status"
+            ><span class="pulse" aria-hidden="true"></span
+            ><span class="pill__text">Available for projects</span></span
+          >
+          <a class="btn btn--sm btn--light" href="#contact" data-magnetic
+            ><span class="btn__label">Let's talk</span></a
+          >
+          <button
+            class="burger"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="menu"
+            data-burger
+          >
+            <span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile menu overlay -->
+    <div
+      class="menu"
+      id="menu"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Site menu"
+      data-menu
+      inert
+    >
+      <div class="menu__bg" aria-hidden="true"></div>
+      <div class="menu__inner">
+        <p class="eyebrow menu__eyebrow">Menu</p>
+        <nav aria-label="Mobile">
+          <ol class="menu__links">
+            <li><a href="index.html#about"><span class="menu__idx">01</span>About</a></li>
+            <li><a href="index.html#experience"><span class="menu__idx">02</span>Experience</a></li>
+            <li><a href="index.html#education"><span class="menu__idx">03</span>Education</a></li>
+            <li><a href="index.html#certificates"><span class="menu__idx">04</span>Certificates</a></li>
+            <li><a href="index.html#sport"><span class="menu__idx">05</span>Sport</a></li>
+            <li><a href="index.html#expertise"><span class="menu__idx">06</span>Skills</a></li>
+            <li><a href="products.html"><span class="menu__idx">07</span>Products</a></li>
+            <li><a href="#contact"><span class="menu__idx">08</span>Contact</a></li>
+          </ol>
+        </nav>
+        <div class="menu__foot">
+          <a class="menu__action" href="tel:+93795021888"
+            ><svg class="i"><use href="#i-phone" /></svg>+93 79 502 1888</a
+          >
+          <a class="menu__action" href="https://wa.me/93795021888" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat" /></svg>WhatsApp</a>
+          <a
+            class="menu__action"
+            href="https://t.me/Ghalib_Software_Company1"
+            target="_blank"
+            rel="noopener"
+            ><svg class="i"><use href="#i-send" /></svg>Telegram</a
+          >
+          <a
+            class="menu__action"
+            href="mailto:ghalib.software.service.company@gmail.com"
+            ><svg class="i"><use href="#i-mail" /></svg>Email</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <main id="main" tabindex="-1">
+      <section id="products" class="section products" data-scene="core" aria-labelledby="products-title">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow"><span class="eyebrow__rule" aria-hidden="true"></span>Products</p>
+            <h1 class="section-title" id="products-title">Software I <span class="grad-text">built</span></h1>
+            <p class="section-lede">Apps and systems made in Herat for shops, businesses and students.</p>
+          </header>
+          <div class="slider" data-slider>
+            <div class="slider__bar">
+              <span class="slider__count" data-slider-count aria-live="polite">1 / 6</span>
+              <button class="icon-btn" type="button" data-slide="-1" aria-label="Previous product"><svg class="i" aria-hidden="true"><use href="#i-arrow-r" /></svg></button>
+              <button class="icon-btn" type="button" data-slide="1" aria-label="Next product"><svg class="i" aria-hidden="true"><use href="#i-arrow-r" /></svg></button>
+            </div>
+            <ul class="slider__track" tabindex="0" aria-label="Products">
+              <li class="product product--hesab">
+                <div class="product__copy">
+                  <div class="product__logo"><img src="assets/screens/logo.webp" width="96" height="96" alt="Hesab-o-Ketab logo" /></div>
+                  <p class="eyebrow">Mobile app</p>
+                  <h2 class="product__title">Hesab-o-Ketab</h2>
+                  <p class="product__fa" lang="fa-AF" dir="rtl">حساب و کتاب</p>
+                  <p class="product__text">An offline account book for shopkeepers: income, expenses, debts, projects, reminders and reports in Dari, Pashto and English.</p>
+                  <div class="product__links"><a class="btn btn--sm btn--green" href="hesab-o-ketab/android/"><span class="btn__label">Android version</span><svg class="i" aria-hidden="true"><use href="#i-arrow-r" /></svg></a><a class="btn btn--sm btn--ghost" href="hesab-o-ketab/ios/"><span class="btn__label">iOS version</span><svg class="i" aria-hidden="true"><use href="#i-arrow-r" /></svg></a><p class="product__policies"><a class="link" href="hesab-o-ketab/privacy-policy/">Android privacy policy</a><a class="link" href="hesab-o-ketab/ios/privacy-policy/">iOS privacy policy</a></p></div>
+                </div>
+                <div class="product__shot"><img src="assets/screens/home.webp" width="416" height="872" alt="Hesab-o-Ketab home screen" loading="lazy" /></div>
+              </li>
+              <li class="product product--oil">
+                <div class="product__copy">
+                  <div class="product__logo"><img src="assets/screens/naft-logo.webp" width="72" height="72" alt="Naft System logo" /></div>
+                  <p class="eyebrow">Business system · Web app</p>
+                  <h2 class="product__title">Naft System</h2>
+                  <p class="product__fa" lang="fa-AF" dir="rtl">نفت · سیستم مدیریت تیل‌فروشی</p>
+                  <p class="product__text">Fuel dealers sell by the ton, barrel or liter, track stock across depots and reconcile cash and hawala payments.</p>
+                  <div class="product__links"><a class="btn btn--sm btn--light" href="oil-system/"><span class="btn__label">See the system</span><svg class="i" aria-hidden="true"><use href="#i-arrow-r" /></svg></a></div>
+                </div>
+                <div class="product__shot"><img src="oil-system/dashboard.png" width="1440" height="1022" alt="Naft System dashboard with sample data" loading="lazy" /></div>
+              </li>
+              <li class="product product--zargar">
+                <div class="product__copy">
+                  <div class="product__logo"><span aria-hidden="true">Z</span></div>
+                  <p class="eyebrow">Business system</p>
+                  <h2 class="product__title">Zargar System</h2>
+                  <p class="product__fa" lang="fa-AF" dir="rtl">سیستم زرگر</p>
+                  <p class="product__text">Staff records, payroll and gold accounting in one system for goldsmiths.</p>
+                  <div class="product__links"><a class="btn btn--sm btn--light" href="zargar-system/"><span class="btn__label">See the system</span><svg class="i" aria-hidden="true"><use href="#i-arrow-r" /></svg></a></div>
+                </div>
+                
+              </li>
+              <li class="product product--noskha">
+                <div class="product__copy">
+                  <div class="product__logo"><span aria-hidden="true">Rx</span></div>
+                  <p class="eyebrow">Health platform</p>
+                  <h2 class="product__title">NoskhaOnline</h2>
+                  <p class="product__fa" lang="fa-AF" dir="rtl">نسخه آنلاین</p>
+                  <p class="product__text">A platform for managing medical prescriptions online.</p>
+                  <div class="product__links"><a class="btn btn--sm btn--light" href="noskha-online/"><span class="btn__label">See the platform</span><svg class="i" aria-hidden="true"><use href="#i-arrow-r" /></svg></a></div>
+                </div>
+                
+              </li>
+              <li class="product product--academy">
+                <div class="product__copy">
+                  <div class="product__logo"><span aria-hidden="true">IOA</span></div>
+                  <p class="eyebrow">Education platform</p>
+                  <h2 class="product__title">Islamic Online Academy</h2>
+                  <p class="product__fa" lang="fa-AF" dir="rtl">اکادمی آنلاین اسلامی</p>
+                  <p class="product__text">Programming lessons with examples, practice, quizzes and saved progress, in English and Dari.</p>
+                  <div class="product__links"><a class="btn btn--sm btn--light" href="islamic-online-academy/"><span class="btn__label">See the academy</span><svg class="i" aria-hidden="true"><use href="#i-arrow-r" /></svg></a></div>
+                </div>
+                <div class="product__shot"><img src="assets/screens/academy.webp" width="1280" height="800" alt="Islamic Online Academy login page" loading="lazy" /></div>
+              </li>
+              <li class="product product--test">
+                <div class="product__copy">
+                  <div class="product__logo"><span aria-hidden="true">IO</span></div>
+                  <p class="eyebrow">Education platform</p>
+                  <h2 class="product__title">Islamic Online Test Center</h2>
+                  <p class="product__fa" lang="fa-AF" dir="rtl">مرکز آنلاین امتحانات اسلامی</p>
+                  <p class="product__text">Timed programming exams with automatic scores and PDF results.</p>
+                  <div class="product__links"><a class="btn btn--sm btn--light" href="islamic-online-test-center/"><span class="btn__label">See the test center</span><svg class="i" aria-hidden="true"><use href="#i-arrow-r" /></svg></a></div>
+                </div>
+                <div class="product__shot"><img src="assets/screens/test-center.webp" width="1280" height="800" alt="Islamic Online Test Center home page" loading="lazy" /></div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== 05 COMPANY ===================== -->
+      <section
+        id="company"
+        class="section company"
+        data-scene="galaxy"
+        aria-labelledby="company-title"
+      >
+        <div class="company__bg" aria-hidden="true"></div>
+        <div class="container">
+          <div class="company__grid">
+            <div class="company__brand">
+              <div class="sticker" data-sticker>
+                <div class="sticker__halo" aria-hidden="true"></div>
+                <div class="sticker__orbit" aria-hidden="true"></div>
+                <div class="sticker__dotwrap" aria-hidden="true">
+                  <div class="sticker__dot-x">
+                    <div class="sticker__dot-y">
+                      <span class="sticker__dot"></span>
+                    </div>
+                  </div>
+                </div>
+                <div class="sticker__tilt">
+                  <picture>
+                    <source
+                      type="image/webp"
+                      srcset="assets/img/ghalib-logo.webp"
+                    />
+                    <img
+                      class="sticker__img"
+                      src="assets/img/ghalib-logo.png"
+                      alt="Ghalib Software Services Company logo: a torch over an open book beneath an arch"
+                      width="699"
+                      height="760"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </picture>
+                </div>
+              </div>
+              <div class="company__fa-block" data-reveal>
+                <p class="company__fa" lang="fa-AF" dir="rtl">
+                  شرکت خدمات ساخت نرم‌افزاری غالب
+                </p>
+                <p class="company__fa-tag" lang="fa-AF" dir="rtl">
+                  مسیر شما به سوی آینده تکنالوژی
+                </p>
+              </div>
+            </div>
+
+            <div class="company__copy">
+              <p class="eyebrow" data-reveal>
+                <span class="eyebrow__idx">(02)</span
+                ><span class="eyebrow__rule" aria-hidden="true"></span>Company ·
+                Founder &amp; Lead Engineer
+              </p>
+              <h2
+                class="section-title company__title"
+                id="company-title"
+                data-split="words"
+              >
+                Ghalib Software Services
+                <span class="grad-text grad-text--brand">Company</span>
+              </h2>
+              <p class="company__tagline" data-reveal="mask">
+                Your path to the future of technology.
+              </p>
+              <p class="company__intro" data-reveal>
+                Ghalib is the company I founded to close the gap between
+                learning technology and putting it to work. We train people,
+                build software for businesses and institutions, and handle the
+                everyday digital services they depend on, from software licences
+                to international payments. From learning skills to building
+                solutions for your business.
+              </p>
+
+              <ol class="spines" data-spines aria-label="What Ghalib does">
+                <li class="spine spine--blue">
+                  <span class="spine__word">Learn</span
+                  ><span class="spine__note"
+                    >11 courses: programming, web, networking, accounting</span
+                  >
+                </li>
+                <li class="spine spine--orange">
+                  <span class="spine__word">Develop</span
+                  ><span class="spine__note"
+                    >Websites, web apps &amp; mobile apps</span
+                  >
+                </li>
+                <li class="spine spine--blue">
+                  <span class="spine__word">Build</span
+                  ><span class="spine__note"
+                    >Management systems for your business</span
+                  >
+                </li>
+                <li class="spine spine--grey">
+                  <span class="spine__word">Grow</span
+                  ><span class="spine__note"
+                    >Digital services, licences &amp; payments</span
+                  >
+                </li>
+              </ol>
+            </div>
+          </div>
+
+          <!-- Services tabs -->
+          <div class="services" id="services">
+            <div class="services__head">
+              <h3 class="services__title" data-reveal>What we offer</h3>
+              <div
+                class="tabs__list"
+                role="tablist"
+                aria-label="Ghalib services"
+                data-tabs
+              >
+                <button
+                  class="tab"
+                  type="button"
+                  role="tab"
+                  id="tab-software"
+                  aria-controls="panel-software"
+                  aria-selected="true"
+                  data-tab="software"
+                >
+                  <span>Software<span class="tab__x"> services</span></span
+                  ><span class="tab__count">06</span>
+                </button>
+                <button
+                  class="tab"
+                  type="button"
+                  role="tab"
+                  id="tab-digital"
+                  aria-controls="panel-digital"
+                  aria-selected="false"
+                  tabindex="-1"
+                  data-tab="digital"
+                >
+                  <span>Digital<span class="tab__x"> services</span></span
+                  ><span class="tab__count">04</span>
+                </button>
+                <button
+                  class="tab"
+                  type="button"
+                  role="tab"
+                  id="tab-academy"
+                  aria-controls="panel-academy"
+                  aria-selected="false"
+                  tabindex="-1"
+                  data-tab="academy"
+                >
+                  <span>Academy</span><span class="tab__count">11</span>
+                </button>
+                <span class="tabs__ink" aria-hidden="true"></span>
+              </div>
+            </div>
+
+            <div
+              class="tab-panel"
+              id="panel-software"
+              role="tabpanel"
+              aria-labelledby="tab-software"
+              tabindex="0"
+              data-panel="software"
+            >
+              <h4 class="tab-panel__heading">Software services</h4>
+              <p class="tab-panel__lede">Solutions that fit your needs.</p>
+              <ul class="offer-grid">
+                <li class="offer">
+                  <span class="offer__icon" aria-hidden="true"
+                    ><svg class="i"><use href="#i-web" /></svg
+                  ></span>
+                  <h5>Websites &amp; web apps</h5>
+                  <p>
+                    Service and organisational websites, mobile-friendly from
+                    the start.
+                  </p>
+                </li>
+                <li class="offer">
+                  <span class="offer__icon" aria-hidden="true"
+                    ><svg class="i"><use href="#i-db" /></svg
+                  ></span>
+                  <h5>Management systems &amp; databases</h5>
+                  <p>
+                    Record keeping, history search and reporting your staff will
+                    actually use.
+                  </p>
+                </li>
+                <li class="offer">
+                  <span class="offer__icon" aria-hidden="true"
+                    ><svg class="i"><use href="#i-store" /></svg
+                  ></span>
+                  <h5>Business-specific solutions</h5>
+                  <p>
+                    Systems for oil &amp; gas companies, agencies, cafés and
+                    pharmacies.
+                  </p>
+                </li>
+                <li class="offer">
+                  <span class="offer__icon" aria-hidden="true"
+                    ><svg class="i"><use href="#i-mobile" /></svg
+                  ></span>
+                  <h5>Mobile applications</h5>
+                  <p>Design and development of the apps your business needs.</p>
+                </li>
+                <li class="offer">
+                  <span class="offer__icon" aria-hidden="true"
+                    ><svg class="i"><use href="#i-sliders" /></svg
+                  ></span>
+                  <h5>Needs-based development</h5>
+                  <p>
+                    Features, reports and user access defined around the way you
+                    work.
+                  </p>
+                </li>
+                <li class="offer">
+                  <span class="offer__icon" aria-hidden="true"
+                    ><svg class="i"><use href="#i-building" /></svg
+                  ></span>
+                  <h5>Working with institutions</h5>
+                  <p>Requirements analysis, system build and staff training.</p>
+                </li>
+              </ul>
+            </div>
+
+            <div
+              class="tab-panel"
+              id="panel-digital"
+              role="tabpanel"
+              aria-labelledby="tab-digital"
+              tabindex="0"
+              data-panel="digital"
+            >
+              <h4 class="tab-panel__heading">Digital services</h4>
+              <p class="tab-panel__lede">
+                Technology for work, skills for the future.
+              </p>
+              <ul class="offer-grid offer-grid--2">
+                <li class="offer">
+                  <span class="offer__icon" aria-hidden="true"
+                    ><svg class="i"><use href="#i-card" /></svg
+                  ></span>
+                  <h5>Digital services &amp; online payments</h5>
+                  <p>
+                    Premium subscriptions, and buying or renewing online tools
+                    and services.
+                  </p>
+                </li>
+                <li class="offer">
+                  <span class="offer__icon" aria-hidden="true"
+                    ><svg class="i"><use href="#i-key" /></svg
+                  ></span>
+                  <h5>Software licences</h5>
+                  <p>Windows, Office, Photoshop and other software.</p>
+                </li>
+                <li class="offer">
+                  <span class="offer__icon" aria-hidden="true"
+                    ><svg class="i"><use href="#i-send" /></svg
+                  ></span>
+                  <h5>Telegram services</h5>
+                  <p>
+                    Telegram Premium purchase and activation, plus wallet
+                    services.
+                  </p>
+                </li>
+                <li class="offer">
+                  <span class="offer__icon" aria-hidden="true"
+                    ><svg class="i"><use href="#i-globe" /></svg
+                  ></span>
+                  <h5>International payments</h5>
+                  <p>
+                    Visa and Mastercard payments for software, courses, and
+                    computer &amp; network gear.
+                  </p>
+                </li>
+              </ul>
+            </div>
+
+            <div
+              class="tab-panel"
+              id="panel-academy"
+              role="tabpanel"
+              aria-labelledby="tab-academy"
+              tabindex="0"
+              data-panel="academy"
+            >
+              <h4 class="tab-panel__heading">Academy</h4>
+              <p class="tab-panel__lede">
+                Eleven courses across two tracks, taught with experienced
+                instructors from Ghalib University.
+              </p>
+              <div class="academy">
+                <div class="academy__group">
+                  <div class="academy__head">
+                    <h5>Programming &amp; web</h5>
+                    <p class="academy__motto">
+                      From program logic to a finished product.
+                    </p>
+                  </div>
+                  <ul class="courses">
+                    <li class="course">
+                      <span class="course__name">Python</span
+                      ><span class="course__syl"
+                        >Fundamentals, loops, functions, files</span
+                      >
+                    </li>
+                    <li class="course">
+                      <span class="course__name">Java</span
+                      ><span class="course__syl"
+                        >Classes, objects, applications</span
+                      >
+                    </li>
+                    <li class="course">
+                      <span class="course__name">C++</span
+                      ><span class="course__syl">Logic, arrays, OOP</span>
+                    </li>
+                    <li class="course">
+                      <span class="course__name">Front-End Web</span
+                      ><span class="course__syl">HTML, CSS, JavaScript</span>
+                    </li>
+                    <li class="course">
+                      <span class="course__name">Full-Stack Web</span
+                      ><span class="course__syl">Server-side, databases</span>
+                    </li>
+                    <li class="course">
+                      <span class="course__name">Flutter</span
+                      ><span class="course__syl"
+                        >Dart &amp; cross-platform apps</span
+                      >
+                    </li>
+                  </ul>
+                </div>
+                <div class="academy__group">
+                  <div class="academy__head">
+                    <h5>Computer, accounting &amp; networking</h5>
+                    <p class="academy__motto">
+                      From ICDL and QuickBooks to MikroTik routers.
+                    </p>
+                  </div>
+                  <ul class="courses">
+                    <li class="course">
+                      <span class="course__name">ICDL</span
+                      ><span class="course__syl"
+                        >Windows, Word, Excel, Internet, PowerPoint</span
+                      >
+                    </li>
+                    <li class="course">
+                      <span class="course__name">QuickBooks</span
+                      ><span class="course__syl"
+                        >Sales, receipts &amp; payments, financial reports</span
+                      >
+                    </li>
+                    <li class="course">
+                      <span class="course__name">Network+</span
+                      ><span class="course__syl"
+                        >Concepts, equipment, cabling, IP addressing</span
+                      >
+                    </li>
+                    <li class="course">
+                      <span class="course__name">Advanced Network+</span
+                      ><span class="course__syl"
+                        >Wireless, services, security, troubleshooting</span
+                      >
+                    </li>
+                    <li class="course">
+                      <span class="course__name">MTCNA</span
+                      ><span class="course__syl"
+                        >MikroTik routers, internet, routing, firewalls</span
+                      >
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Brochure -->
+          <div class="company__brochure">
+            <div class="company__brochure-head">
+              <h3 class="sub-title" data-split="words">
+                Flip through the
+                <span class="grad-text grad-text--brand">brochure</span>
+              </h3>
+              <p data-reveal>
+                Six panels, in Dari. Drag, swipe or use the arrow keys; select
+                the centre panel to zoom in.
+              </p>
+            </div>
+            <div class="company__brochure-stage" data-reveal>
+              <div class="brochure" data-brochure>
+                <div
+                  class="brochure__stage"
+                  data-stage
+                  tabindex="0"
+                  aria-roledescription="carousel"
+                  aria-label="Ghalib company brochure"
+                >
+                  <figure
+                    class="brochure__slide"
+                    data-index="0"
+                    aria-roledescription="slide"
+                    aria-label="1 of 6: Cover"
+                  >
+                    <img
+                      src="assets/img/brochure-panel-1.webp"
+                      alt="Brochure cover: Ghalib Software Services Company"
+                      width="666"
+                      height="1512"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </figure>
+                  <figure
+                    class="brochure__slide"
+                    data-index="1"
+                    aria-roledescription="slide"
+                    aria-label="2 of 6: Digital services"
+                  >
+                    <img
+                      src="assets/img/brochure-panel-2.webp"
+                      alt="Brochure panel: digital services, software licences, Telegram services and international payments"
+                      width="664"
+                      height="1512"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </figure>
+                  <figure
+                    class="brochure__slide"
+                    data-index="2"
+                    aria-roledescription="slide"
+                    aria-label="3 of 6: Software services"
+                  >
+                    <img
+                      src="assets/img/brochure-panel-3.webp"
+                      alt="Brochure panel: software services, from websites to systems for institutions"
+                      width="664"
+                      height="1506"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </figure>
+                  <figure
+                    class="brochure__slide"
+                    data-index="3"
+                    aria-roledescription="slide"
+                    aria-label="4 of 6: Programming &amp; web courses"
+                  >
+                    <img
+                      src="assets/img/brochure-panel-4.webp"
+                      alt="Brochure panel: programming and web development courses, Python to Flutter"
+                      width="660"
+                      height="1506"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </figure>
+                  <figure
+                    class="brochure__slide"
+                    data-index="4"
+                    aria-roledescription="slide"
+                    aria-label="5 of 6: Computer, accounting &amp; network courses"
+                  >
+                    <img
+                      src="assets/img/brochure-panel-5.webp"
+                      alt="Brochure panel: computer, accounting and networking courses, ICDL to MTCNA"
+                      width="666"
+                      height="1506"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </figure>
+                  <figure
+                    class="brochure__slide"
+                    data-index="5"
+                    aria-roledescription="slide"
+                    aria-label="6 of 6: Contact &amp; branches"
+                  >
+                    <img
+                      src="assets/img/brochure-panel-6.webp"
+                      alt="Brochure panel: contact details and the two branches in Herat"
+                      width="660"
+                      height="1512"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </figure>
+                </div>
+                <div class="brochure__ui">
+                  <button
+                    class="brochure__nav"
+                    data-dir="-1"
+                    type="button"
+                    aria-label="Previous panel"
+                  ></button>
+                  <div class="brochure__dots" data-dots></div>
+                  <button
+                    class="brochure__nav"
+                    data-dir="1"
+                    type="button"
+                    aria-label="Next panel"
+                  ></button>
+                  <button class="brochure__open" data-open-full type="button">
+                    View full brochure
+                  </button>
+                </div>
+                <p
+                  class="brochure__caption"
+                  data-caption
+                  aria-live="polite"
+                ></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Branches -->
+          <div class="branches">
+            <div class="branches__head">
+              <h3 class="sub-title" data-split="words">Visit us in Herat</h3>
+              <p data-reveal>
+                Two branches, one team. Call, message or drop by.
+              </p>
+            </div>
+            <div class="branches__grid" data-stagger>
+              <address class="branch">
+                <span class="branch__num">Branch 01</span>
+                <span class="branch__icon" aria-hidden="true"
+                  ><svg class="i"><use href="#i-pin" /></svg
+                ></span>
+                <strong class="branch__name">Mustawfiat Crossroads</strong>
+                <span class="branch__addr"
+                  >Burj-e-Sadaf, 2nd floor, Office 207, Herat</span
+                >
+                <button
+                  class="chip-btn"
+                  type="button"
+                  data-copy="Mustawfiat Crossroads, Burj-e-Sadaf, 2nd floor, Office 207, Herat"
+                >
+                  <svg class="i" aria-hidden="true"><use href="#i-copy" /></svg
+                  >Copy address
+                </button>
+              </address>
+              <address class="branch">
+                <span class="branch__num">Branch 02</span>
+                <span class="branch__icon" aria-hidden="true"
+                  ><svg class="i"><use href="#i-cap" /></svg
+                ></span>
+                <strong class="branch__name">Ghalib University Herat</strong>
+                <span class="branch__addr"
+                  >Faculty of Computer Science, Herat</span
+                >
+                <button
+                  class="chip-btn"
+                  type="button"
+                  data-copy="Ghalib University Herat, Faculty of Computer Science"
+                >
+                  <svg class="i" aria-hidden="true"><use href="#i-copy" /></svg
+                  >Copy address
+                </button>
+              </address>
+              <div class="quick">
+                <p class="quick__title">Quick actions</p>
+                <ul class="quick__list">
+                  <li class="quick__item">
+                    <a class="quick__link" href="tel:+93795730709"
+                      ><svg class="i" aria-hidden="true">
+                        <use href="#i-phone" /></svg
+                      ><span><small>Office</small>+93 795 730 709</span></a
+                    >
+                    <button
+                      class="icon-btn icon-btn--sm"
+                      type="button"
+                      data-copy="+93 795 730 709"
+                      aria-label="Copy +93 795 730 709"
+                    >
+                      <svg class="i" aria-hidden="true">
+                        <use href="#i-copy" />
+                      </svg>
+                    </button>
+                  </li>
+                  <li class="quick__item">
+                    <a class="quick__link" href="tel:+93794176579"
+                      ><svg class="i" aria-hidden="true">
+                        <use href="#i-phone" /></svg
+                      ><span><small>Office</small>+93 794 176 579</span></a
+                    >
+                    <button
+                      class="icon-btn icon-btn--sm"
+                      type="button"
+                      data-copy="+93 794 176 579"
+                      aria-label="Copy +93 794 176 579"
+                    >
+                      <svg class="i" aria-hidden="true">
+                        <use href="#i-copy" />
+                      </svg>
+                    </button>
+                  </li>
+                  <li class="quick__item">
+                    <a
+                      class="quick__link"
+                      href="https://t.me/Ghalib_Software_Company1"
+                      target="_blank"
+                      rel="noopener"
+                      ><svg class="i" aria-hidden="true">
+                        <use href="#i-send" /></svg
+                      ><span
+                        ><small>Telegram</small>@Ghalib_Software_Company1</span
+                      ></a
+                    >
+                    <button
+                      class="icon-btn icon-btn--sm"
+                      type="button"
+                      data-copy="@Ghalib_Software_Company1"
+                      aria-label="Copy Telegram username"
+                    >
+                      <svg class="i" aria-hidden="true">
+                        <use href="#i-copy" />
+                      </svg>
+                    </button>
+                  </li>
+                  <li class="quick__item">
+                    <a
+                      class="quick__link"
+                      href="mailto:ghalib.software.service.company@gmail.com"
+                      ><svg class="i" aria-hidden="true">
+                        <use href="#i-mail" /></svg
+                      ><span
+                        ><small>Email</small
+                        >ghalib.software.service.company@gmail.com</span
+                      ></a
+                    >
+                    <button
+                      class="icon-btn icon-btn--sm"
+                      type="button"
+                      data-copy="ghalib.software.service.company@gmail.com"
+                      aria-label="Copy email address"
+                    >
+                      <svg class="i" aria-hidden="true">
+                        <use href="#i-copy" />
+                      </svg>
+                    </button>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== 07 CONTACT ===================== -->
+      <section
+        id="contact"
+        class="section contact"
+        data-scene="portal"
+        aria-labelledby="contact-title"
+      >
+        <div class="container">
+          <p class="eyebrow" data-reveal>
+            <span class="eyebrow__idx">(03)</span
+            ><span class="eyebrow__rule" aria-hidden="true"></span>Contact
+          </p>
+          <div class="contact__hero">
+            <h2 class="contact__title" id="contact-title">
+              <span class="contact__line" data-split="chars"
+                >Let's build something</span
+              >
+              <span class="contact__line" data-split="chars"
+                >that <span class="grad-text">lasts.</span></span
+              >
+            </h2>
+            <a
+              class="hello"
+              href="mailto:ghalib.software.service.company@gmail.com?subject=Hello%20Dawood"
+              data-magnetic
+              data-magnetic-strength="0.45"
+              aria-label="Say hello by email"
+            >
+              <svg class="hello__ring" viewBox="0 0 200 200" aria-hidden="true">
+                <defs>
+                  <path
+                    id="hello-circle"
+                    d="M100,100 m-82,0 a82,82 0 1,1 164,0 a82,82 0 1,1 -164,0"
+                  />
+                </defs>
+                <text>
+                  <textPath href="#hello-circle">
+                    START A PROJECT · SAY HELLO · START A PROJECT · SAY HELLO ·
+                  </textPath>
+                </text>
+              </svg>
+              <span class="hello__inner"
+                ><span class="btn__label">Say hello</span
+                ><svg class="i" aria-hidden="true">
+                  <use href="#i-arrow-ur" /></svg
+              ></span>
+            </a>
+          </div>
+          <p class="contact__lede" data-reveal="mask">
+            Have a product to build, a system to replace, or a team to train?
+            Tell me about it. I work in Dari, Pashto and English, from Herat.
+          </p>
+
+          <div class="contact__grid">
+            <ul class="contact-cards" data-stagger>
+              <li class="contact-card" data-spotlight>
+                <span class="contact-card__icon" aria-hidden="true"
+                  ><svg class="i"><use href="#i-phone" /></svg
+                ></span>
+                <span class="contact-card__k">Phone</span>
+                <a class="contact-card__v" href="tel:+93795021888"
+                  >+93 79 502 1888</a
+                >
+                <button
+                  class="chip-btn"
+                  type="button"
+                  data-copy="+93 79 502 1888"
+                >
+                  <svg class="i" aria-hidden="true"><use href="#i-copy" /></svg
+                  >Copy
+                </button>
+              </li>
+              <li class="contact-card" data-spotlight>
+                <span class="contact-card__icon" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-chat" /></svg></span>
+                <span class="contact-card__k">WhatsApp</span>
+                <a class="contact-card__v" href="https://wa.me/93795021888" target="_blank" rel="noopener">+93 79 502 1888</a>
+                <a class="chip-btn" href="https://wa.me/93795021888" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-arrow-ur" /></svg>Open chat</a>
+              </li>
+              <li class="contact-card" data-spotlight>
+                <span class="contact-card__icon" aria-hidden="true"
+                  ><svg class="i"><use href="#i-send" /></svg
+                ></span>
+                <span class="contact-card__k">Telegram</span>
+                <a
+                  class="contact-card__v"
+                  href="https://t.me/Ghalib_Software_Company1"
+                  target="_blank"
+                  rel="noopener"
+                  >@Ghalib_<wbr />Software_<wbr />Company1</a
+                >
+                <a
+                  class="chip-btn"
+                  href="https://t.me/Ghalib_Software_Company1"
+                  target="_blank"
+                  rel="noopener"
+                  ><svg class="i" aria-hidden="true">
+                    <use href="#i-arrow-ur" /></svg
+                  >Open chat</a
+                >
+              </li>
+              <li class="contact-card" data-spotlight>
+                <span class="contact-card__icon" aria-hidden="true"
+                  ><svg class="i"><use href="#i-mail" /></svg
+                ></span>
+                <span class="contact-card__k">Email</span>
+                <a
+                  class="contact-card__v contact-card__v--sm"
+                  href="mailto:ghalib.software.service.company@gmail.com"
+                  >ghalib.software.service.company<wbr />@gmail.com</a
+                >
+                <button
+                  class="chip-btn"
+                  type="button"
+                  data-copy="ghalib.software.service.company@gmail.com"
+                >
+                  <svg class="i" aria-hidden="true"><use href="#i-copy" /></svg
+                  >Copy
+                </button>
+              </li>
+              <li class="contact-card" data-spotlight>
+                <span class="contact-card__icon" aria-hidden="true"
+                  ><svg class="i"><use href="#i-pin" /></svg
+                ></span>
+                <span class="contact-card__k">Location</span>
+                <span class="contact-card__v">Herat, Afghanistan</span>
+                <span class="contact-card__note"
+                  >Mustawfiat Crossroads &amp; Ghalib University</span
+                >
+              </li>
+            </ul>
+
+            <form
+              class="form"
+              data-contact-form
+              action="mailto:ghalib.software.service.company@gmail.com"
+              method="post"
+              enctype="text/plain"
+              novalidate
+            >
+              <div class="form__head">
+                <h3 class="form__title">Write a message</h3>
+                <p class="form__note">
+                  This opens your email app with everything filled in. Nothing
+                  is stored here.
+                </p>
+              </div>
+              <div class="field">
+                <label for="f-name">Your name</label>
+                <input
+                  id="f-name"
+                  name="name"
+                  type="text"
+                  autocomplete="name"
+                  required
+                  minlength="2"
+                  aria-describedby="f-name-err"
+                />
+                <p class="field__error" id="f-name-err"></p>
+              </div>
+              <div class="field">
+                <label for="f-email">Email</label>
+                <input
+                  id="f-email"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  inputmode="email"
+                  required
+                  aria-describedby="f-email-err"
+                />
+                <p class="field__error" id="f-email-err"></p>
+              </div>
+              <div class="field">
+                <label for="f-msg">What are you building?</label>
+                <textarea
+                  id="f-msg"
+                  name="message"
+                  rows="5"
+                  required
+                  minlength="10"
+                  aria-describedby="f-msg-err"
+                ></textarea>
+                <p class="field__error" id="f-msg-err"></p>
+              </div>
+              <div class="form__actions">
+                <button class="btn btn--primary" type="submit" data-magnetic>
+                  <span class="btn__label">Send via email</span>
+                  <span class="btn__icon" aria-hidden="true"
+                    ><svg class="i"><use href="#i-arrow-r" /></svg
+                    ><svg class="i"><use href="#i-arrow-r" /></svg
+                  ></span>
+                </button>
+                <p class="form__alt">
+                  Prefer WhatsApp or Telegram? I usually reply within a day.
+                </p>
+              </div>
+              <p class="form__status" data-form-status role="status"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer__top">
+          <div class="footer__cols">
+            <nav class="footer__col" aria-label="Footer">
+              <p class="footer__k">Index</p>
+              <ul>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#experience">Experience</a></li>
+                <li><a href="index.html#education">Education</a></li>
+                <li><a href="index.html#certificates">Certificates</a></li>
+                <li><a href="index.html#sport">Sport</a></li>
+                <li><a href="index.html#expertise">Skills</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="#contact">Contact</a></li>
+              </ul>
+            </nav>
+            <div class="footer__col">
+              <p class="footer__k">Contact</p>
+              <ul>
+                <li><a href="tel:+93795021888">+93 79 502 1888</a></li>
+                <li><a href="https://wa.me/93795021888" target="_blank" rel="noopener">WhatsApp</a></li>
+                <li>
+                  <a
+                    href="https://t.me/Ghalib_Software_Company1"
+                    target="_blank"
+                    rel="noopener"
+                    >Telegram</a
+                  >
+                </li>
+                <li>
+                  <a href="mailto:ghalib.software.service.company@gmail.com"
+                    >Email</a
+                  >
+                </li>
+                <li><span>Herat, Afghanistan</span></li>
+                <li>
+                  <a
+                    href="https://linkedin.com/in/muhammad-dawood-saddiqi"
+                    target="_blank"
+                    rel="noopener"
+                    >LinkedIn</a
+                  >
+                </li>
+                <!-- EDIT: add your GitHub/LinkedIn here -->
+              </ul>
+            </div>
+            <div class="footer__col footer__col--colophon">
+              <p class="footer__k">Colophon</p>
+              <p>
+                Built from scratch with HTML, CSS, JavaScript &amp; three.js.
+              </p>
+              <p class="footer__fa" lang="fa-AF" dir="rtl">ساخته‌شده در هرات</p>
+            </div>
+          </div>
+          <button
+            class="to-top"
+            type="button"
+            data-to-top
+            data-magnetic
+            aria-label="Back to top"
+          >
+            <svg class="i" aria-hidden="true"><use href="#i-arrow-up" /></svg>
+          </button>
+        </div>
+      </div>
+      <p class="footer__mark" data-footer-mark>
+        <span class="footer__mark-outline">Dawood Saddiqi</span>
+        <span class="footer__mark-fill" aria-hidden="true">Dawood Saddiqi</span>
+      </p>
+      <div class="container footer__bottom">
+        <p>© 2026 Mohammad Dawood Saddiqi</p>
+        <p class="footer__time">Herat <span data-clock>UTC+4:30</span></p>
+      </div>
+    </footer>
+
+    <div class="cursor" aria-hidden="true">
+      <div class="cursor__ring"><span class="cursor__label"></span></div>
+      <div class="cursor__dot"></div>
+    </div>
+
+    <script defer src="assets/vendor/gsap.min.js"></script>
+    <script defer src="assets/vendor/ScrollTrigger.min.js"></script>
+    <script defer src="assets/vendor/lenis.min.js"></script>
+    <script defer src="assets/vendor/three.min.js"></script>
+    <script defer src="js/scene.js"></script>
+    <script defer src="js/components.js"></script>
+    <script defer src="js/main.js"></script>
+    <script defer src="js/slider.js"></script>
+  </body>
+</html>

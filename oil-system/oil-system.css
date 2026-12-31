@@ -77,3 +77,21 @@ figure a:hover img { outline: 2px solid var(--teal); }
   figure a > span { font-size: 11px; }
 }
 
+
+/* Shared by the other product pages */
+.features { border-top: 0; }
+.introduction--text { grid-template-columns: minmax(0, 760px); }
+.product-footer .product__links { margin-top: 0; }
+.app-head { display: flex; gap: clamp(20px, 4vw, 48px); padding-block: clamp(32px, 5vw, 72px); }
+.app-head__logo { width: clamp(64px, 10vw, 120px); height: auto; align-self: flex-start; }
+.app-head h1 { margin-top: 12px; font-size: clamp(2.6rem, 6vw, 5rem); }
+.facts-row { display: flex; flex-wrap: wrap; gap: 20px 56px; padding-block: 28px; border-block: 1px solid var(--line-2); }
+.facts-row dt { font-size: 14px; color: var(--text-dim); }
+.shots { display: flex; gap: 24px; margin-top: 40px; padding-bottom: 16px; overflow-x: auto; scrollbar-width: thin; }
+.shots li { flex: 0 0 220px; font-size: 14px; color: var(--text-dim); }
+.shots img { margin-bottom: 12px; border-radius: 28px; }
+.video-row { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 40px; margin-top: 40px; align-items: start; }
+.film { width: 100%; height: auto; margin-top: 32px; border-radius: 12px; }
+.steps-list { display: grid; gap: 12px; margin-top: 28px; padding-left: 1.4em; list-style: decimal; color: var(--text-dim); }
+@media (max-width: 960px) { .video-row { grid-template-columns: 1fr; } }
+@media (max-width: 600px) { .app-head { flex-direction: column; } }
