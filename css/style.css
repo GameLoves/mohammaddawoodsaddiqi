@@ -1499,5 +1499,8 @@ html.reduced-motion [data-reveal="mask"] > .rv-inner,html.reveal-all [data-revea
   .product{ grid-template-columns:1fr; align-content:start; min-height:0; }
   :is(.product--hesab,.product--amlak) .product__shot{ height:300px; }
 }
+.site-nav__links a{ padding:0 10px; }
+.site-nav__links a.is-site{ color:#fff; font-weight:700; white-space:nowrap; }
 @media (min-width:900px) and (max-width:1400px){ .site-nav__links a{ padding:0 7px; font-size:13px; } }
-@media (min-width:900px) and (max-width:1180px){ .site-nav__name{ display:none; } }
+@media (min-width:900px) and (max-width:1220px){ .site-nav__name{ display:none; } }
+@media (min-width:900px) and (max-width:1060px){ .site-nav__links a{ padding:0 5px; } .site-nav__right{ display:none; } }
